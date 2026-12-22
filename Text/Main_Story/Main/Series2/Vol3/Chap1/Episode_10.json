@@ -1,0 +1,3287 @@
+{
+  "TitleJP": "船上の追いかけっこ",
+  "TitleKR": "선상의 추격전",
+  "TitleEN": "Chase on Deck",
+  "TitleTH": "ไล่ล่าบนเรือ",
+  "TitleTW": "船上的追逐戰",
+  "DescJP": "下船の日を迎え、後は手続きを残すのみとなった矢先にサミーが突然姿を消した。船上での追いかけっこが始まるものの、多くの生徒がサミーを匿ったことで追跡は長引いていく。ついに追い詰めたサミーを捕まえようとするミナトだったが、目測を誤り海へ転落してしまう。禁忌に縛られ誰もミナトへ近づけない中、真っ先に動いたのはサミーだった。",
+  "DescKR": "하선의 날, 새미는 갑작스럽게 모습을 감추고 추격전이 시작된다. 학생들이 새미를 숨겨주는 바람에 추격전은 길어지고, 막다른 곳에 몰린 새미를 붙잡으려다 미나토가 바다에 빠진다. 금기 때문에 모두가 미나토에게 다가가지 못하던 와중, 새미가 먼저 그녀에게 발을 내민다.",
+  "DescEN": "Sammy disappears on the scheduled day of his departure, sparking a chase atop the deck. The students help house the fugitive, until the pursuit ends with Minato falling into the sea while trying to catch him. But while the thought of the taboo stops everyone in their tracks, Sammy is the first to reach out a helping paw.",
+  "DescTH": "ในวันที่ต้องลงจากเรือ แซมมี่ก็ได้หายตัวไปอย่างกะทันหัน แล้วการไล่ล่า\nก็เริ่มต้นขึ้น การไล่ล่ายืดเยื้อออกไปเพราะเหล่านักเรียนช่วยซ่อนแซมมี่ไว้ ขณะที่พยายามจับแซมมี่ที่ถูกไล่จนมุม มินาโตะก็ตกลงไปในทะเล ในระหว่างที่ทุกคนไม่กล้าเข้าใกล้มินาโตะเพราะข้อห้าม แซมมี่ก็เป็นฝ่าย\nยื่นเท้าให้เธอก่อน",
+  "DescTW": "下船當天，薩米突然消失了蹤影，一場追逐戰就此展開。由於學生們暗中藏匿薩米，追逐戰拖得很長，湊在想抓住被逼到絕路的薩米時掉進了海裡。就在所有人因禁忌而不敢靠近湊的時候，薩米率先向他伸出了腳。",
+  "DialogJP": [
+    {
+      "Text": "第10話;船上の追いかけっこ"
+    },
+    {
+      "Text": "（数日後）"
+    },
+    {
+      "Text": "（形式的な行政手続きを踏んで、いくつかの書類を交わしたあと――）"
+    },
+    {
+      "Text": "（サミーを下船させる準備が整った）"
+    },
+    {
+      "Text": "オリュンポス号・アイランド士官室"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "お待ちしてました、先生。\n……連邦生徒会長も。"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "アミ",
+      "Text": "アイランドへようこそ。"
+    },
+    {
+      "Text": "[s1] \"2人とも、お疲れ様。\""
+    },
+    {
+      "Text": "[s2] \"変わりない？\""
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "アミ",
+      "Text": "はい、おかげさまで。"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "アミ",
+      "Text": "サミーの下船をめぐってちょっとした騒ぎはありましたが、\nトライデントの迅速な対応で大事には至りませんでした。"
+    },
+    {
+      "Text": "[s] \"ちょっとした騒ぎ？\""
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "サミーと別れるのは寂しいと言って、一部の生徒が騒ぎを起こしまして。"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "怪しい民間療法でサミーを治そうとする生徒や、\nサミーの毛で玉を作りたいとアイランドに無断侵入する生徒など……。"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "アミ",
+      "Text": "たしかにサミーは抜け毛が多いほうですが……無茶ぶりが過ぎます。"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "とはいえ、問題らしい問題はそれくらいでした。\n連邦生徒会の決定ということで、みんな従ってくれています。"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "最初から連邦生徒会長の意見を仰いでおけばよかったですね。"
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "連邦生徒会長",
+      "Text": "いえ。"
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "連邦生徒会長",
+      "Text": "私はただ、名前を貸しただけですよ？"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "ですがそのおかげで、残された時間を気持ちの整理に使うことができました。\nあのままでは答えのない争いを続けていたでしょうから。"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "やはり、禁忌と慣習には抗えないみたいですね。"
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "連邦生徒会長",
+      "Text": "……。"
+    },
+    {
+      "Text": "[ns] \"それで、サミーはどこに……？\""
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "アミ",
+      "Text": "いつもの場所にいると思います。"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "アミ",
+      "Text": "朝ご飯を食べた後は、決まってテーブルの下にあるクッションで昼寝をするので。"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "アミ",
+      "Text": "きっと今も――",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "アミ",
+      "Text": "サミー！？",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "サミーがいない！？どこに行ったの？",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "アミ",
+      "Text": "分かりません……この時間は毎日必ずここにいたのに……。",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "アミ",
+      "Text": "誰か、サミーを見た人は？",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 4195501912,
+      "Name": "アイランド部員",
+      "Text": "じ、実はさっき……朝ご飯を食べたサミーが、甲板に出て行くのを見かけて……。",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 4195501912,
+      "Name": "アイランド部員",
+      "Text": "申し訳ありません。朝の散歩かと思い……。",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "アミ",
+      "Text": "おかしいですね。",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "アミ",
+      "Text": "どうして今日に限って……。",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "まさか、船から下ろそうとしていることに気づいて……？",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "Text": "[s] \"サミーは言葉が分かるの？\""
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "いいえ。ですが、年相応に察しはいいほうでして。"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "シャワーの準備をしたり、予防接種をしようとしたら、すぐいなくなって……。"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "オデュッセイアは隠れられる場所が多いので、\n前には1週間も姿をくらませていたこともありましたね……。"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "アミ",
+      "Text": "それは今より元気だったころの話です。\n今のサミーの体調を考えたら、いつ何が起きるかも分かりません。"
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "連邦生徒会長",
+      "Text": "こうしている場合ではないようですね。"
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "連邦生徒会長",
+      "Text": "みんなでサミーを探しましょう。"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "サミー！"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "アミ",
+      "Text": "出てきなさーい！"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "アミ",
+      "Text": "どこにいるの――"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "サミー",
+      "Text": "にゃお。",
+      "Image": "Image/Scenario/popup334_2.png"
+    },
+    {
+      "Text": "[ns] \"あそこ！ロープの上！\""
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "私が引きつけます。"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "ほ～ら、サミー。君の大好きなおやつだよ～"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "こっちにおいで～美味しいよ～"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "サミー",
+      "Text": "にゃん。"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "くっ。"
+    },
+    {
+      "Text": "[ns] \"船を飛び移った！？\""
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "連邦生徒会長",
+      "Text": "まだまだ身のこなしが軽やかですね。\n海に落ちるかもしれないのに、ものともしないだなんて。"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "アミ",
+      "Text": "サミーにとっては船全体がキャットタワーのようなものですから。"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "アミ",
+      "Text": "毎日のように船の間を行き来して学園中を駆け回ってきたので……\nオデュッセイアの地理に一番詳しいのはサミーかもしれません。"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "とにかく追いかけましょう！"
+    },
+    {
+      "Text": "（その後も、サミーとの追いかけっこが続いた）"
+    },
+    {
+      "Text": "（しかし、手すりや狭い通路を巧みに使うせいでなかなか捕まらず――）"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "アミ",
+      "Text": "やっ！"
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "連邦生徒会長",
+      "Text": "あら。"
+    },
+    {
+      "Text": "[s] \"捕まえた？\""
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "取り逃がしました！"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "サミー",
+      "Text": "にゃおーん。"
+    },
+    {
+      "Text": "（さらには予想外の邪魔も入った）"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "アミ",
+      "Text": "はぁ、はぁ……。\nこ、ここに、サミーが来ませんでしたか？"
+    },
+    {
+      "CharacterName": 2023230308,
+      "Name": "オデュッセイアの生徒",
+      "Text": "サミーというと……猫のサミーですか？"
+    },
+    {
+      "CharacterName": 2023230308,
+      "Name": "オデュッセイアの生徒",
+      "Text": "すみませんが、今日は見ていません。"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "おかしいな。こっちに逃げてきたはずなのに……。"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "サミー",
+      "Text": "にゃお。"
+    },
+    {
+      "CharacterName": 2023230308,
+      "Name": "オデュッセイアの生徒",
+      "Text": "しーっ！静かにしててって言ったじゃん！"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "アミ",
+      "Text": "……まさか、サミーを匿っていたんですか！？"
+    },
+    {
+      "CharacterName": 2023230308,
+      "Name": "オデュッセイアの生徒",
+      "Text": "も、申し訳ありません！\nサミーが下船する前にもっと顔を見たくて……。"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "サミー",
+      "Text": "にゃお～",
+      "Image": "Image/Scenario/popup334_7.png"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "アミ",
+      "Text": "待ちなさい！"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "アミ",
+      "Text": "あの……。"
+    },
+    {
+      "CharacterName": 3704769125,
+      "Name": "トライデントの部員",
+      "Text": "あれ、艦長と副長……それにシャーレの先生まで？"
+    },
+    {
+      "CharacterName": 3704769125,
+      "Name": "トライデントの部員",
+      "Text": "そんなに急いでどうされました？"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "アミ",
+      "Text": "サミー、こっちに来ましたよね？"
+    },
+    {
+      "CharacterName": 3704769125,
+      "Name": "トライデントの部員",
+      "Text": "……。"
+    },
+    {
+      "CharacterName": 3704769125,
+      "Name": "トライデントの部員",
+      "Text": "……いいえ？"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "アミ",
+      "Text": "……本当に？"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "まさか、船内の風紀を守るトライデントが嘘をつくわけ――"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "サミー",
+      "Text": "にゃあ～"
+    },
+    {
+      "CharacterName": 3704769125,
+      "Name": "トライデントの部員",
+      "Text": "……バレたか。"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "アミ",
+      "Text": "あなた達まで！"
+    },
+    {
+      "Text": "[s] \"ごめん、ちょっと通るね！\""
+    },
+    {
+      "Text": "（一部の生徒がサミーを匿ったり、探すのを邪魔したことにより、\n追いかけっこは想像以上に長引いてしまった）"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "アミ",
+      "Text": "はぁ、はぁ……。"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "アミ",
+      "Text": "皆さん……どうしてサミーを匿うのですか？\n昨日までは何も不満を言わなかったじゃないですか！"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "言ってないから不満がないとは限らないけど……。"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "まさかトライデントの生徒まで加勢するとは思わなかった。"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "どうして、いつもと違うことを……。"
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "連邦生徒会長",
+      "Text": "それは、いつもと違う状況だからでしょう。"
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "連邦生徒会長",
+      "Text": "それより……サミーはこれを遊びだと思っているのか、とても楽しそうに見えますね。"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "サミー",
+      "Text": "ごろんごろん……ごろにゃーん。"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "アミ",
+      "Text": "あのバカ猫……。"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "このままではらちが明かないので、二手に分かれましょう。"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "アミ副長と先生は左舷からサミーを誘い出してもらえますか？"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "私は右舷で待機しながら、船首の行き止まりでサミーを捕えます。"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "アミ",
+      "Text": "下手すれば海に落ちる危険もありますが……もうこの手しかありません。"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "アミ",
+      "Text": "艦長、健闘を祈ります。\n行きましょう、[USERNAME]先生。こちらです。"
+    },
+    {
+      "Text": "[s] \"任せて！\""
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "アミ",
+      "Text": "サミー……止まりなさい！"
+    },
+    {
+      "Text": "[ns] \"ガオー！食べちゃうぞぉ！\""
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "サミー",
+      "Text": "にゃふっ……！"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "アミ",
+      "Text": "サミーが船首に行きました……！"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "アミ",
+      "Text": "艦長！今です！"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "捕まえ――"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "サミー",
+      "Text": "にゃあ！"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "あれっ！？"
+    },
+    {
+      "Text": "[ns] \"ミナト……！\""
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "アミ",
+      "Text": "艦長！大丈夫ですか！？"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "だ……大丈夫！"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "ちゃんと泳げるし、掴まれるものもあるから！"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "アミ",
+      "Text": "ですが……。"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "副長、忘れたの？\n水面で垂直に浮いて溺れている者は助けない。何度も言ったはずだよ。"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "とりあえず……はしごか何か、登れそうなもの投げてほしいな。"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "アミ",
+      "Text": "すぐ用意します！少々お待ちを！"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "サミー",
+      "Text": "にゃあ――"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "え……？"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "ちょっ、サミー！？危ないでしょ！早く甲板に上がりなさい！"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "サミー",
+      "Text": "にゃん……にゃうん……。"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "なあに、溺れた私が心配なの？"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "泳げないくせに、いっちょ前に心配してくれちゃって。"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "サミー",
+      "Text": "にゃぁ――"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "あれだけ追いかけっこさせといて、君は元気そうだね。"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "まったく……泳げる私たちは海を恐れてるのに、泳げない君が海を怖がらないなんて。"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "ふふっ、こういうのを怖いもの知らずって言うのかな？"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "……いや、違うか。\n君も水は怖いんだよね。お風呂は毎度おっかなびっくりだったし。"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "でも、それ以上に……私を心配してくれてるんだ。"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "サミー……ありがとう。"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "ごめんね……。"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "アミ",
+      "Text": "艦長！はしごを下ろしました！こちらへ！"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "ミナト",
+      "Text": "さあ、サミー。もう時間だよ。"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "サミー",
+      "Text": "にゃあ――"
+    },
+    {
+      "Text": "次回;心変わり"
+    }
+  ],
+  "DialogKR": [
+    {
+      "Text": "제10화;선상의 추격전"
+    },
+    {
+      "Text": "(그로부터 며칠 뒤.)"
+    },
+    {
+      "Text": "(형식적인 행정 절차를 밟고, 몇 가지의 서류를 주고받은 뒤……)"
+    },
+    {
+      "Text": "(새미를 오디세이아 학원에서 육지로 내리기 위한 모든 준비가 완료되었다.)"
+    },
+    {
+      "Text": "올림포스 호, 아일랜드 사관실"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "어서 오시지요, 선생님. \n……그리고 총학생회장님."
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "아미",
+      "Text": "아일랜드에 다시 오신 걸 환영합니다."
+    },
+    {
+      "Text": "[s1] \"오랜만이야, 두 사람 모두.\""
+    },
+    {
+      "Text": "[s2] \"그동안 별 일 없었어?\""
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "아미",
+      "Text": "네. 배려해주신 덕분에."
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "아미",
+      "Text": "물론 새미의 처우를 두고 약간의 소란이 있었습니다만, <트라이던트>에서 조속히 대응해 준 덕분에 큰 문제로 불거지지는 않았습니다."
+    },
+    {
+      "Text": "[s] \"약간의 소란이라고?\""
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "네. 새미와의 작별이 아쉽다며, 일부 학생들이 작은 소란을 일으켰거든요."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "새미가 아프다는 말에 수상한 민간요법을 시도하려는 학생이 있지 않나, 새미와 헤어지기 전에 새미의 털 공이 갖고 싶다며 아일랜드에 무단 침입을 시도하지를 않나……"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "아미",
+      "Text": "새미가 아무리 털이 많이 빠진다 해도, 메리노 양도 아닌데 원할 때마다 털 공을 뽑아낼 수 있는 것도 아닌데 말이죠."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "그래도 걱정과는 달리, 총학생회에서 내린 결정이라 하니 모두 순순히 잘 따라주었답니다."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "역시 처음부터 총학생회장님께 의견을 구할 걸 그랬네요."
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "총학생회장",
+      "Text": "천만에요."
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "총학생회장",
+      "Text": "특별한 수고를 한 것도 아니고, 그저 이름을 빌려드린 것뿐인걸요?"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "하지만 그 덕분에 답이 나오지 않는 문제를 두고 싸울 필요도 없어졌고, 저도 새미에 관한 마음을 어느 정도 정리할 수 있었는걸요."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "역시 불합리를 설득할 수 있는 수단은 금기와 관습뿐인 것 같네요."
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "총학생회장",
+      "Text": "……."
+    },
+    {
+      "Text": "[ns] \"그래서 새미는 지금 어디에……?\""
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "아미",
+      "Text": "이 시간의 새미는 늘 같은 장소에 머무르고 있습니다."
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "아미",
+      "Text": "아침밥을 먹은 이후에는 언제나 사관실 탁자 아래의 낡은 방석에 누워 낮잠을 자거든요."
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "아미",
+      "Text": "분명 지금도 이 자리에서……",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "아미",
+      "Text": "……새미?!",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "새, 새미가 어디로 간 거지?",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "아미",
+      "Text": "자, 잘 모르겠습니다…… 그동안 하루도 빠짐 없이 이 방석 위에 있었기에 의심조차 하지 않았는데……",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "아미",
+      "Text": "누구, 혹시 새미를 본 사람 없나요?",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 4195501912,
+      "Name": "아일랜드 부원",
+      "Text": "저…… 사실 아까 새미가 아침을 먹은 뒤에 갑판 위로 나가는 걸 보긴 했습니다만……",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 4195501912,
+      "Name": "아일랜드 부원",
+      "Text": "죄송합니다. 그냥 아침 산책을 간다고만 생각해서 붙잡지 않았어요……",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "아미",
+      "Text": "그것 참 이상하네요.",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "아미",
+      "Text": "그동안 새미는 단 하루도 낮잠 자는 일을 빠트린 적이 없었는데, 오늘은 갑자기 무슨 바람이 불어서 산책을 나간 건지—",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "설마, 우리가 배에서 내리게 하려는 걸 알아차린 건가……?",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "Text": "[s] \"혹시 새미는 사람의 말도 알아들어?\""
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "아뇨. 하지만 나이가 제법 있어서 그런지, 눈치는 꽤 빠르니까요."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "전에도 목욕을 시키거나, 예방 접종을 하려고 하면 귀신 같이 눈치를 채고 몸을 숨겼거든요."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "오디세이아 학원의 특성 상, 고양이가 숨어들만한 좁은 통로가 많기 때문에 예전에는 1주일 넘게 모습을 감춘 적도 있었는데……"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "아미",
+      "Text": "예전이라면 몰라도, 몸이 노쇠해진 지금은 건강에 문제가 생길지도 몰라요."
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "총학생회장",
+      "Text": "아무래도 이러고 있을 때가 아니군요."
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "총학생회장",
+      "Text": "다 같이 나가서 새미가 어디로 갔는지 찾아보도록 하죠."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "……새미!"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "아미",
+      "Text": "새미, 어디에 간 거야?"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "아미",
+      "Text": "이번에야 말로 잡히기만 하면—"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "새미",
+      "Text": "야옹.",
+      "Image": "Image/Scenario/popup334_2.png"
+    },
+    {
+      "Text": "[ns] \"저기, 난간 밧줄 위에 앉아 있어!\""
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "다들 기다려 주세요. 제가 유인해 볼게요."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "새미~ 너 이 간식 좋아하지?"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "이리로 오면 먹게 해 줄 테니까, 그런 위험한 곳에 있지 말고 내려와—"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "새미",
+      "Text": "냥."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "크읏."
+    },
+    {
+      "Text": "[ns] \"난간을 타고…… 다른 배로 넘어갔어?\""
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "총학생회장",
+      "Text": "보기보다 꽤 날렵하네요. 바다에 빠질지도 모르는데 무서워하는 것처럼 보이지도 않고."
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "아미",
+      "Text": "새미에게 이 학원의 복잡한 선수 구조물은 전용 캣타워나 다름없으니까요."
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "아미",
+      "Text": "오래전부터 배를 오가며 학원을 누비고 다녔으니…… 어쩌면 학원의 지리를 제일 잘 이해하고 있는 건 새미일지도 모르겠네요."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "이, 일단은 놓치지 않게 계속 쫓아가시죠!"
+    },
+    {
+      "Text": "(……이후로도 새미를 쫓는 선상의 추격전은 계속되었다.)"
+    },
+    {
+      "Text": "(하지만 새미가 사람이 접근하기 어려운 난간이나, 좁은 통로로 계속 도망치는 바람에 좀처럼 따라잡을 수가 없었고……)"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "아미",
+      "Text": "이얍!"
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "총학생회장",
+      "Text": "어머나."
+    },
+    {
+      "Text": "[s] \"잡았……나?\""
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "놓쳤습니다!"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "새미",
+      "Text": "야옹."
+    },
+    {
+      "Text": "(……심지어 예상치 못한 방해를 받기도 했다.)"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "아미",
+      "Text": "헉, 헉…… \n혹시, 새미 이쪽으로 왔나요?"
+    },
+    {
+      "CharacterName": 2023230308,
+      "Name": "오디세이아 학생",
+      "Text": "새, 새미라면…… 그 고양이 말씀이신가요?"
+    },
+    {
+      "CharacterName": 2023230308,
+      "Name": "오디세이아 학생",
+      "Text": "죄송하지만 오늘은 한 번도 못 봤는데요……"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "이상하네. 분명 방금 전에 이쪽 잔교 위로 도망치는 걸 똑똑히 보았는데."
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "새미",
+      "Text": "냥."
+    },
+    {
+      "CharacterName": 2023230308,
+      "Name": "오디세이아 학생",
+      "Text": "새, 새미! 조용히 숨어 있으라고 했잖아!"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "아미",
+      "Text": "당신, 설마 새미를 숨겨주고 있었던 건가요?!"
+    },
+    {
+      "CharacterName": 2023230308,
+      "Name": "오디세이아 학생",
+      "Text": "죄, 죄송해요! 하지만 새미가 내리기 전에 한 번이라도 더 보고 싶어서……"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "새미",
+      "Text": "야옹~",
+      "Image": "Image/Scenario/popup334_7.png"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "아미",
+      "Text": "거, 거기 서!"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "아미",
+      "Text": "저, 저기……"
+    },
+    {
+      "CharacterName": 3704769125,
+      "Name": "트라이던트 부원",
+      "Text": "어라, 함장님과 부장님…… 거기에 샬레의 선생님까지?"
+    },
+    {
+      "CharacterName": 3704769125,
+      "Name": "트라이던트 부원",
+      "Text": "그렇게 급히 무슨 일이신가요?"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "아미",
+      "Text": "새미, 분명히 이 쪽으로 왔죠?"
+    },
+    {
+      "CharacterName": 3704769125,
+      "Name": "트라이던트 부원",
+      "Text": "………"
+    },
+    {
+      "CharacterName": 3704769125,
+      "Name": "트라이던트 부원",
+      "Text": "아뇨. 고양이는 이쪽 방향으로 오지 않았습니다."
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "아미",
+      "Text": "……정말요?"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "에이. 아무리 그래도 선내 군기를 유지해야 하는 트라이던트 부원들이 거짓말을 할 리가……"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "새미",
+      "Text": "냐아~"
+    },
+    {
+      "CharacterName": 3704769125,
+      "Name": "트라이던트 부원",
+      "Text": "……이런, 들통났네요."
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "아미",
+      "Text": "믿었던 트라이던트 부원들까지!"
+    },
+    {
+      "Text": "[s] \"미안, 먼저 좀 지나갈게!\""
+    },
+    {
+      "Text": "(……일부 오디세이아 학생들이 새미를 숨겨주거나, 경로를 방해하는 바람에 추격전은 예상했던 것보다 훨씬 길어지고 말았다.)"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "아미",
+      "Text": "헉, 헉……"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "아미",
+      "Text": "왜, 다들…… 새미를 숨겨주려고 하는 거죠? \n분명 어제까지는 아무런 불만도 없었잖아요!"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "말하지 않는다고 해서 불만이 없었던 건 아니겠지만……"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "그래도 트라이던트의 학생들까지 가세해서 새미를 숨겨줄 줄은 생각지도 못했어."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "……어째서 다들, 평소 같지 않은 모습을."
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "총학생회장",
+      "Text": "그야, 평소와는 다른 상황이니까요."
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "총학생회장",
+      "Text": "그나저나 새미는 놀이로 착각을 했는지, 아주 신이 난 것처럼 보이네요."
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "새미",
+      "Text": "그릉, 그르릉……"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "아미",
+      "Text": "정말 이럴 때는 얄미워 죽겠다니까……"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "아무래도 이대로 쫓기만 하다가는 끝이 없을 것 같으니, 양동 작전을 쓰도록 하죠."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "아미 부장, 그리고 선생님. 저기 좌현 방향에서 새미를 유인해 주시겠습니까?"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "저는 우현으로 돌아가서 기다리고 있다가, 막다른 선수 쪽에 몰렸을 때 새미를 덮치겠습니다."
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "아미",
+      "Text": "자칫 바다에 빠지기라도 하면 큰일이지만…… 그 방법 밖에는 없을 것 같네요."
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "아미",
+      "Text": "그럼 부탁드리겠습니다. [USERNAME] 선생님, 이쪽으로."
+    },
+    {
+      "Text": "[s] \"음, 맡겨만 줘!\""
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "아미",
+      "Text": "새미…… 거기 서!"
+    },
+    {
+      "Text": "[ns] \"어흥! 이 쪽이다!\""
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "새미",
+      "Text": "……!"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "아미",
+      "Text": "새미가 막다른 선수에……"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "아미",
+      "Text": "함장님, 지금입니다!"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "잡았—"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "새미",
+      "Text": "우냥!"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "어, 어라?!"
+    },
+    {
+      "Text": "[ns] \"……미나토!\""
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "아미",
+      "Text": "하, 함장님! 괜찮으신가요?!"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "어푸…… 나, 나는…… 괜찮아."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "내가 수영을 못하는 것도 아니고, 어차피 그리 깊은 물도 아니잖아?"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "아미",
+      "Text": "하지만……"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "부장, 벌써 오디세이아의 금기를 잊어버린 거야? 물 위에서 수직으로 헤엄치는 익수자에게는 가까이 오면 안 된다고 누차 말했는데."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "일단은…… 뭔가 잡고 올라갈 수 있게 사다리나 내려줘."
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "아미",
+      "Text": "네…… 네! 잠시만 기다려 주세요. 금방 사다리를 내릴게요!"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "새미",
+      "Text": "냐아—"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "응……?"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "잠깐, 새미! 위험하잖아. 빨리 갑판 위로 올라가!"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "새미",
+      "Text": "끄응…… 끙."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "뭐야. 물에 빠진 내가 걱정되어서 다가온 거야?"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "수영도 못하는 고양이 주제에…… 누굴 걱정하는 거야."
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "새미",
+      "Text": "냐아아아—"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "……오전 내내 골탕을 먹인 주제에, 대답은 잘하네."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "뭔가 우습네. 수영을 할 줄 아는 사람은 바다를 두려워하는데, 정작 수영을 할 줄 모르는 고양이는 바다를 두려워하지 않는다니."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "모르니까 용감하다는 게 이럴 때 쓰는 표현이려나?"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "……아니, 너도 물은 두렵겠지. 목욕물만 봐도 진저리를 쳤으면서."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "하지만, 그 이상으로 나를 소중히 여겼던 거구나."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "고마워, 새미."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "그리고 미안해……"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "아미",
+      "Text": "함장, 구명 사다리 내렸습니다. 이쪽으로 오세요!"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "미나토",
+      "Text": "자, 새미. 돌아갈 시간이야."
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "새미",
+      "Text": "냐아—"
+    },
+    {
+      "Text": "다음화;변심"
+    }
+  ],
+  "DialogEN": [
+    {
+      "Text": "Episode 10;Chase on Deck"
+    },
+    {
+      "Text": "A few days later..."
+    },
+    {
+      "Text": "It took some paperwork and a lot of red tape, but eventually..."
+    },
+    {
+      "Text": "All the preparations for Sammy's final disembarkation from Odyssey were in place."
+    },
+    {
+      "Text": "Olympos, Island Officer Quarters"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "Welcome, Sensei...and General Student Council President."
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "Ami",
+      "Text": "Welcome back to Island's office."
+    },
+    {
+      "Text": "[s1] \"It's been a while, both of you.\""
+    },
+    {
+      "Text": "[s2] \"How have things been?\""
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "Ami",
+      "Text": "They've been okay, thank you."
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "Ami",
+      "Text": "As expected, there were a few disputes over the decision surrounding Sammy's future and treatment. But thanks to Trident's quick response, it didn't escalate into a major conflict."
+    },
+    {
+      "Text": "[s] \"What kind of disputes?\""
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "Some students were pretty upset about the idea of sending Sammy off."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "Some of them tried to use obscure home remedies they found online to help... While others broke into Island's quarters hoping to get one of Sammy's fur balls to remember him by."
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "Ami",
+      "Text": "Sammy does shed a lot, but he's not some merino sheep! You can't expect him to produce fur balls at that rate!"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "But everyone fell in line after hearing the General Student Council made the decision."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "I really should have asked for your advice from the get-go, General Student Council President."
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "General Student Council President",
+      "Text": "Please don't mention it."
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "General Student Council President",
+      "Text": "All I did was lend you my title. I can hardly claim credit."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "But it was thanks to your title that we're not stuck in that endless cycle anymore. And I feel a little better about the whole Sammy situation too."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "Taboos and customs really are the only means that can justify the irrational."
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "General Student Council President",
+      "Text": "..."
+    },
+    {
+      "Text": "[ns] \"So where's Sammy right now...?\""
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "Ami",
+      "Text": "He usually naps at this time of day."
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "Ami",
+      "Text": "There's an old cushion under the table in the Officers' Quarters that he'll usually lie down on after breakfast."
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "Ami",
+      "Text": "He's probably there right—",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "Ami",
+      "Text": "Sammy?!",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "Wh-Where is he?",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "Ami",
+      "Text": "He's always here... I have no idea where he could have gone.",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "Ami",
+      "Text": "Has anyone seen Sammy?",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 4195501912,
+      "Name": "Island Member",
+      "Text": "Um... I saw him head out onto the deck after breakfast...",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 4195501912,
+      "Name": "Island Member",
+      "Text": "I apologize. I thought that was his usual morning walk and didn't stop him.",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "Ami",
+      "Text": "How strange.",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "Ami",
+      "Text": "Sammy never skips his naptime... What made him change his routine?",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "Do you think he's realized that we're trying to kick him off the ship?",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "Text": "[s] \"Can Sammy understand human language?\""
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "No, but he's very intuitive. Maybe that just comes with old age?"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "He somehow always knew when it was time for his shots! Or if we wanted to give him a bath... He'd go right into hiding."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "There are obviously a million different hiding spots for a cat at Odyssey. He's gone missing for an entire week before."
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "Ami",
+      "Text": "It wasn't that much of a concern back then, but with his health problems now..."
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "General Student Council President",
+      "Text": "Now's not the time to ruminate."
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "General Student Council President",
+      "Text": "Let's all head out to look for Sammy."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "...Sammy!"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "Ami",
+      "Text": "Sammy, where are you?"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "Ami",
+      "Text": "This time for sure, when I get you..."
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "Sammy",
+      "Text": "Meow.",
+      "Image": "Image/Scenario/popup334_2.png"
+    },
+    {
+      "Text": "[ns] \"There! On the rope railing!\""
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "Step back, everyone. I'll lure him in."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "Sammy, look! It's your favorite snack!"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "Ps, pss, psss! Just come on down from there, and it's all yours."
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "Sammy",
+      "Text": "Meow."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "Tsk."
+    },
+    {
+      "Text": "[ns] \"Did he just...jump to another ship?\""
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "General Student Council President",
+      "Text": "He may be old, but he's very agile. He doesn't seem the slightest bit afraid of falling into the sea either."
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "Ami",
+      "Text": "The academy's complex bow structure is more or less a giant, custom-made cat tower for him."
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "Ami",
+      "Text": "He's spent his whole life traveling across these ships. He probably knows this whole fleet better than any living soul."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "M-More importantly, we have to go after Sammy!"
+    },
+    {
+      "Text": "We chased Sammy from deck to deck."
+    },
+    {
+      "Text": "But he was fleet-footed and knew the ships like the back of his paw. Catching up to him seemed like an impossible task."
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "Ami",
+      "Text": "Yah!"
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "General Student Council President",
+      "Text": "Oh my."
+    },
+    {
+      "Text": "[s] \"Did we...get him?\""
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "Sammy! Noooo!"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "Sammy",
+      "Text": "Meow."
+    },
+    {
+      "Text": "...We had an unexpected interruption."
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "Ami",
+      "Text": "*huff* *huff* Have either of you seen Sammy pass by here?"
+    },
+    {
+      "CharacterName": 2023230308,
+      "Name": "Odyssey Student",
+      "Text": "Sammy, as in, the cat?"
+    },
+    {
+      "CharacterName": 2023230308,
+      "Name": "Odyssey Student",
+      "Text": "Sorry, no. I haven't seen him at all today."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "Are you sure? I swear I saw Sammy run toward the pier."
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "Sammy",
+      "Text": "Meow."
+    },
+    {
+      "CharacterName": 2023230308,
+      "Name": "Odyssey Student",
+      "Text": "S-Sammy! I told you to stay quiet in there!"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "Ami",
+      "Text": "Y-You were hiding him in there?"
+    },
+    {
+      "CharacterName": 2023230308,
+      "Name": "Odyssey Student",
+      "Text": "I-I'm sorry! I just wanted a little more time with him before he leaves!"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "Sammy",
+      "Text": "Meow!",
+      "Image": "Image/Scenario/popup334_7.png"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "Ami",
+      "Text": "S-Stop right there!"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "Ami",
+      "Text": "U-Um..."
+    },
+    {
+      "CharacterName": 3704769125,
+      "Name": "Trident Member",
+      "Text": "Eh? The Captain, First Mate...and even Sensei? The one from Schale?"
+    },
+    {
+      "CharacterName": 3704769125,
+      "Name": "Trident Member",
+      "Text": "What's all this about?"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "Ami",
+      "Text": "Sammy was here, right?"
+    },
+    {
+      "CharacterName": 3704769125,
+      "Name": "Trident Member",
+      "Text": "..."
+    },
+    {
+      "CharacterName": 3704769125,
+      "Name": "Trident Member",
+      "Text": "No, ma'am. Sammy did not travel anywhere in this direction."
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "Ami",
+      "Text": "...Is that so?"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "Members of Trident uphold discipline on our ships. They would never lie to us."
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "Sammy",
+      "Text": "Meow..."
+    },
+    {
+      "CharacterName": 3704769125,
+      "Name": "Trident Member",
+      "Text": "...Oops. Looks like we would."
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "Ami",
+      "Text": "Et tu, Trident?!"
+    },
+    {
+      "Text": "[s] \"Sorry, excuse me!\""
+    },
+    {
+      "Text": "Everywhere we went, Odyssey students worked together to hide Sammy or keep us from getting to him. It made the already impossible pursuit drag on and on."
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "Ami",
+      "Text": "*huff* *huff*"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "Ami",
+      "Text": "Why...is everyone hiding Sammy from us? When not a single person said anything about being upset!"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "Silence doesn't always exactly indicate agreement..."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "I really didn't expect even Trident to join in, though."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "This isn't how our students usually operate."
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "General Student Council President",
+      "Text": "Nothing about this situation is usual for them, is it?"
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "General Student Council President",
+      "Text": "Sammy seems to be enjoying himself quite a bit. Maybe he thinks we're playing."
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "Sammy",
+      "Text": "Purr, purr..."
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "Ami",
+      "Text": "Sammy sure knows how to rub salt in the wound..."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "We're never going to catch up to him, so let's try something else. A diversionary tactic."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "First Mate Ami and Sensei. Could you please lure Sammy toward the port side?"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "When he's cornered at the bow, I'll jump down from the starboard and get him."
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "Ami",
+      "Text": "He could fall into the water... But I guess we have no better options right now."
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "Ami",
+      "Text": "I'll leave it to you then, Captain. [USERNAME] Sensei, this way."
+    },
+    {
+      "Text": "[s] \"Okay, leave it to me!\""
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "Ami",
+      "Text": "Sammy... Stop right there!"
+    },
+    {
+      "Text": "[ns] \"Mrow! This way!\""
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "Sammy",
+      "Text": "...!"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "Ami",
+      "Text": "Sammy's on the bow!"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "Ami",
+      "Text": "Now, Captain!"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "I got y—"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "Sammy",
+      "Text": "H-Huh?!"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "A-Augh!"
+    },
+    {
+      "Text": "[ns] \"Minato!\""
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "Ami",
+      "Text": "C-Captain! Are you okay?!"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "*glub* I-I'm...fine."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "It's not like I can't swim. And we're docked at port anyway."
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "Ami",
+      "Text": "But..."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "Are you forgetting our taboos now, First Mate? Never approach a person drowning vertically in water!"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "...Could I get a ladder? Or a rope to climb up on?"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "Ami",
+      "Text": "Y-Yes...! Give me one moment. I'll get you a ladder right away!"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "Sammy",
+      "Text": "Meow..."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "Huh...?"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "Wait, Sammy! It's dangerous! Get back on deck!"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "Sammy",
+      "Text": "*whimper*"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "Huh. Were you worried about me because I fell into the water?"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "You can't even swim! You're in no position to be worrying right now."
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "Sammy",
+      "Text": "Meowww."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "After this cat-and-mouse all morning, you have the audacity to give me attitude?"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "It's pretty ironic, isn't it? You can't even swim, but you're still braver than all of us people who can."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "Is this why they say ignorance and courage are two sides of the same coin?"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "...Considering how hard it is to get you to take a bath, I guess you're actually pretty scared of water."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "But I'm more important to you than that fear?"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "Thank you, Sammy."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "And I'm sorry..."
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "Ami",
+      "Text": "I've lowered the rescue ladder, Captain. This way!"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "Minato",
+      "Text": "Okay, Sammy. Let's go home."
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "Sammy",
+      "Text": "Meow..."
+    },
+    {
+      "Text": "Next Episode;A Change of Heart"
+    }
+  ],
+  "DialogTH": [
+    {
+      "Text": "ตอนที่ 10;ไล่ล่าบนเรือ"
+    },
+    {
+      "Text": "(ไม่กี่วันต่อมา)"
+    },
+    {
+      "Text": "(หลังจากดำเนินขั้นตอนทางธุรการตามระเบียบ และรับส่งเอกสารกันบางส่วนแล้ว...)"
+    },
+    {
+      "Text": "(การเตรียมการทั้งหมดเพื่อพาแซมมี่จากโรงเรียนโอดิสซีย์มาอยู่บนบกก็เสร็จสิ้น)"
+    },
+    {
+      "Text": "ห้องนายทหารไอแลนด์ เรือโอลิมปัส"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "เชิญค่ะ คุณครู แล้วก็ท่านประธานองค์การนักเรียน..."
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "อามิ",
+      "Text": "ยินดีต้อนรับกลับสู่ไอแลนด์ค่ะ"
+    },
+    {
+      "Text": "[s1] \"ไม่ได้เจอกันนานเลยนะ ทุกอย่างราบรื่นดีมั้ย?\""
+    },
+    {
+      "Text": "[s2] \"ช่วงที่ผ่านมาไม่มีอะไรเกิดขึ้นใช่มั้ย?\""
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "อามิ",
+      "Text": "ค่ะ ต้องขอบคุณที่ทั้งสองท่านช่วยจัดการให้ค่ะ"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "อามิ",
+      "Text": "ถึงจะมีเรื่องวุ่นวายนิดหน่อยเกี่ยวกับการจัดการแซมมี่ แต่ <ไทรเดนต์> ก็รับมือได้รวดเร็ว เลยไม่บานปลายเป็นปัญหาใหญ่ค่ะ"
+    },
+    {
+      "Text": "[s] \"เรื่องวุ่นวายนิดหน่อยเหรอ?\""
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "ค่ะ นักเรียนบางคนเสียดายที่ต้องอำลาแซมมี่ เลยก่อเรื่องวุ่นวายขึ้นมานิดหน่อยค่ะ"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "มีทั้งนักเรียนที่ได้ยินว่าแซมมี่ป่วยแล้วพยายามใช้วิธีรักษาโรคแบบพื้นบ้านที่น่าสงสัย และคนที่อยาก\nได้ลูกบอลขนของแซมมี่ก่อนแยกจากกัน จนพยายามบุกรุกไอแลนด์โดยไม่ได้รับอนุญาตค่ะ..."
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "อามิ",
+      "Text": "ถึงแซมมี่จะขนร่วงเยอะ แต่ก็ไม่ใช่แกะเมอริโน จะดึงขนมาทำลูกบอลทุกครั้งที่อยากได้ไม่ได้หรอกค่ะ"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "แต่ต่างจากที่กังวลตรงที่ พอบอกว่านี่เป็นการตัดสินใจขององค์การนักเรียน ทุกคนก็ยอมทำตามกัน\nแต่โดยดีค่ะ"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "น่าจะขอความคิดเห็นจากท่านประธานองค์การนักเรียนตั้งแต่แรกเลยนะคะ"
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "ประธานองค์การนักเรียน",
+      "Text": "ไม่หรอกค่ะ"
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "ประธานองค์การนักเรียน",
+      "Text": "ฉันไม่ได้ลงแรงอะไรเป็นพิเศษ แค่ให้ยืมชื่อไปใช้เท่านั้นเองค่ะ"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "แต่เพราะอย่างนั้น พวกเราถึงไม่ต้องทะเลาะกันด้วยปัญหาที่หาคำตอบไม่ได้อีก และฉันเองก็จัดการความรู้สึกเรื่องแซมมี่ได้ระดับหนึ่งค่ะ"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "ดูเหมือนสิ่งที่ช่วยให้ยอมรับความไม่สมเหตุสมผลได้ ก็มีแค่ข้อห้ามกับธรรมเนียมจริงๆ ค่ะ"
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "ประธานองค์การนักเรียน",
+      "Text": "..."
+    },
+    {
+      "Text": "[ns] \"แล้วตอนนี้แซมมี่อยู่ที่ไหนเหรอ...?\""
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "อามิ",
+      "Text": "เวลานี้แซมมี่จะอยู่ที่เดิมเสมอค่ะ"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "อามิ",
+      "Text": "หลังอาหารเช้า จะไปนอนกลางวันบนเบาะเก่าๆ ใต้โต๊ะในห้องนายทหารค่ะ"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "อามิ",
+      "Text": "ตอนนี้ก็น่าจะอยู่ตรงนี้...",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "อามิ",
+      "Text": "แซมมี่...?!",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "ซะ... แซมมี่ไปไหนแล้ว?",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "อามิ",
+      "Text": "มะ... ไม่รู้เหมือนกันค่ะ... ปกติก็มานอนอยู่บนเบาะนี้ทุกวันไม่เคยขาด ฉันเลยไม่ได้นึกสงสัยอะไรเลย...",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "อามิ",
+      "Text": "มีใครเห็นแซมมี่บ้างมั้ยคะ?",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 4195501912,
+      "Name": "สมาชิกไอแลนด์",
+      "Text": "เอ่อ... ที่จริงเมื่อกี้ฉันเห็นแซมมี่ออกไปบนดาดฟ้าหลังกินอาหารเช้าเสร็จค่ะ...",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 4195501912,
+      "Name": "สมาชิกไอแลนด์",
+      "Text": "ขอโทษค่ะ ฉันคิดว่าแซมมี่แค่ออกไปเดินเล่นตอนเช้า เลยไม่ได้ห้ามไว้...",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "อามิ",
+      "Text": "แปลกจริงๆ นะคะ",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "อามิ",
+      "Text": "ที่ผ่านมาแซมมี่มานอนกลางวันทุกวัน ไม่เคยขาดแม้แต่วันเดียว ทำไมวันนี้จู่ๆ ถึงนึกอยากออกไป\nเดินเล่นขึ้นมา...",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "หรือว่าจะรู้ตัวว่าพวกเราตั้งใจจะพาลงจากเรือ...?",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "Text": "[s] \"แซมมี่เข้าใจคำพูดของคนด้วยเหรอ?\""
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "ไม่ค่ะ แต่คงเพราะอายุเยอะแล้ว เลยรู้ทันอะไรค่อนข้างเร็วค่ะ"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "เมื่อก่อนพอจะจับอาบน้ำหรือฉีดวัคซีน ก็รู้ทันอย่างกับมีตาทิพย์ แล้วหนีไปซ่อนทุกทีค่ะ"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "โรงเรียนโอดิสซีย์มีทางเดินแคบๆ ที่แมวเข้าไปซ่อนได้อยู่หลายจุด เคยมีช่วงที่แซมมี่หายไปนานกว่า\n1 สัปดาห์ด้วยนะคะ..."
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "อามิ",
+      "Text": "ถ้าเป็นเมื่อก่อนคงไม่เป็นไร แต่ตอนนี้แซมมี่แก่ลงแล้ว อาจมีปัญหาสุขภาพตามมาอีกก็ได้"
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "ประธานองค์การนักเรียน",
+      "Text": "ไม่ใช่เวลามายืนอยู่แบบนี้แล้วค่ะ"
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "ประธานองค์การนักเรียน",
+      "Text": "ออกไปช่วยกันตามหาแซมมี่กันเถอะค่ะ"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "แซมมี่...!"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "อามิ",
+      "Text": "แซมมี่ ไปไหนแล้วเนี่ย?"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "อามิ",
+      "Text": "คราวนี้ถ้าจับได้ละก็..."
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "แซมมี่",
+      "Text": "เมี้ยว",
+      "Image": "Image/Scenario/popup334_2.png"
+    },
+    {
+      "Text": "[ns] \"ตรงนั้น นั่งอยู่บนเชือกราวกั้น!\""
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "ทุกคนรอก่อนนะคะ ฉันจะลองล่อดูค่ะ"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "แซมมี่~ ชอบขนมนี้ใช่มั้ย?"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "มาทางนี้แล้วจะให้กินนะ อย่าไปอยู่ตรงที่อันตรายแบบนั้น ลงมาเถอะ..."
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "แซมมี่",
+      "Text": "เมี้ยว"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "อึก"
+    },
+    {
+      "Text": "[ns] \"เดินไปตามราวกั้น... แล้วข้ามไปเรืออีกลำแล้วเหรอ?\""
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "ประธานองค์การนักเรียน",
+      "Text": "คล่องแคล่วกว่าที่เห็นนะคะ ทั้งที่อาจตกทะเลได้ แต่ก็ดูไม่กลัวเลย"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "อามิ",
+      "Text": "สำหรับแซมมี่ โครงสร้างซับซ้อนบริเวณหัวเรือของโรงเรียนนี้ ก็ไม่ต่างจากคอนโดแมวส่วนตัวหรอกค่ะ"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "อามิ",
+      "Text": "แซมมี่เดินไปมาระหว่างเรือไปทั่วโรงเรียนมาตั้งนานแล้ว... คนที่รู้เส้นทางในโรงเรียนดีที่สุดอาจเป็น\nแซมมี่ก็ได้นะคะ"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "ตะ... ตอนนี้ไล่ตามต่อก่อนเถอะค่ะ อย่าให้คลาดสายตานะคะ!"
+    },
+    {
+      "Text": "(หลังจากนั้น การไล่ตามแซมมี่บนเรือก็ยังดำเนินต่อไป...)"
+    },
+    {
+      "Text": "(แต่แซมมี่ก็หนีไปตามราวกั้นและทางเดินแคบๆ ที่คนเข้าไปได้ยาก ทำให้ตามจับไม่ได้สักที...)"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "อามิ",
+      "Text": "ฮึบ!"
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "ประธานองค์การนักเรียน",
+      "Text": "ตายจริง"
+    },
+    {
+      "Text": "[s] \"จับได้... แล้วเหรอ?\""
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "หลุดไปแล้วค่ะ!"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "แซมมี่",
+      "Text": "เมี้ยว"
+    },
+    {
+      "Text": "(แถมบางครั้งยังถูกขัดขวางอย่างไม่คาดคิดด้วย...)"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "อามิ",
+      "Text": "แฮ่ก แฮ่ก... แซมมี่มาทางนี้บ้างมั้ยคะ?"
+    },
+    {
+      "CharacterName": 2023230308,
+      "Name": "นักเรียนโอดิสซีย์",
+      "Text": "ซะ... แซมมี่... หมายถึงแมวตัวนั้นเหรอคะ?"
+    },
+    {
+      "CharacterName": 2023230308,
+      "Name": "นักเรียนโอดิสซีย์",
+      "Text": "ขอโทษค่ะ แต่วันนี้ยังไม่เห็นเลย..."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "แปลกจัง เมื่อกี้เห็นชัดๆ ว่าหนีมาทางสะพานขึ้นเรือด้านนี้แท้ๆ"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "แซมมี่",
+      "Text": "เมี้ยว"
+    },
+    {
+      "CharacterName": 2023230308,
+      "Name": "นักเรียนโอดิสซีย์",
+      "Text": "ซะ... แซมมี่! บอกให้ซ่อนเงียบๆ ไง!"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "อามิ",
+      "Text": "นี่คุณ... ซ่อนตัวแซมมี่ไว้เหรอคะ?!"
+    },
+    {
+      "CharacterName": 2023230308,
+      "Name": "นักเรียนโอดิสซีย์",
+      "Text": "ขะ... ขอโทษค่ะ! แต่ก่อนแซมมี่ลงจากเรือ ฉันอยากเจอแซมมี่อีกสักครั้ง..."
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "แซมมี่",
+      "Text": "เมี้ยว~",
+      "Image": "Image/Scenario/popup334_7.png"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "อามิ",
+      "Text": "ยะ... หยุดตรงนั้นนะ!"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "อามิ",
+      "Text": "อะ... เอ่อ..."
+    },
+    {
+      "CharacterName": 3704769125,
+      "Name": "สมาชิกไทรเดนต์",
+      "Text": "อ้าว ท่านกัปตันกับท่านหัวหน้า... แล้วคุณครูของชาเล่ต์ก็ด้วย?"
+    },
+    {
+      "CharacterName": 3704769125,
+      "Name": "สมาชิกไทรเดนต์",
+      "Text": "มีเรื่องอะไรถึงรีบร้อนกันขนาดนั้นคะ?"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "อามิ",
+      "Text": "แซมมี่มาทางนี้แน่ๆ ใช่มั้ยคะ?"
+    },
+    {
+      "CharacterName": 3704769125,
+      "Name": "สมาชิกไทรเดนต์",
+      "Text": "..."
+    },
+    {
+      "CharacterName": 3704769125,
+      "Name": "สมาชิกไทรเดนต์",
+      "Text": "ไม่ค่ะ แมวไม่ได้มาทางนี้"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "อามิ",
+      "Text": "จริงเหรอคะ...?"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "ไม่เอาน่า สมาชิกไทรเดนต์เป็นฝ่ายที่ต้องรักษาระเบียบวินัยบนเรือ คงไม่โกหกหรอก..."
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "แซมมี่",
+      "Text": "เมี้ยว~"
+    },
+    {
+      "CharacterName": 3704769125,
+      "Name": "สมาชิกไทรเดนต์",
+      "Text": "แย่แล้ว ถูกจับได้เสียแล้วค่ะ..."
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "อามิ",
+      "Text": "แม้แต่สมาชิกไทรเดนต์ที่ไว้ใจกันก็!"
+    },
+    {
+      "Text": "[s] \"ขอโทษนะ ครูขอผ่านไปทางนี้ก่อน!\""
+    },
+    {
+      "Text": "(นักเรียนโอดิสซีย์บางคนช่วยซ่อนแซมมี่หรือขวางทางไว้ ทำให้การไล่ตามยืดเยื้อกว่าที่คาดไว้มาก...)"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "อามิ",
+      "Text": "แฮ่ก แฮ่ก..."
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "อามิ",
+      "Text": "ทำไมทุกคน... ถึงพยายามช่วยซ่อนแซมมี่ล่ะคะ? จนถึงเมื่อวานยังไม่มีใครไม่พอใจเลยนี่คะ!"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "ไม่ได้พูดออกมา ก็ไม่ได้หมายความว่าไม่มีอะไรไม่พอใจหรอก..."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "แต่ไม่คิดเลยว่าแม้แต่นักเรียนไทรเดนต์ก็จะช่วยซ่อนแซมมี่ด้วย"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "ทำไมทุกคนถึงทำตัวไม่เหมือนปกติเลย..."
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "ประธานองค์การนักเรียน",
+      "Text": "ก็สถานการณ์ตอนนี้ไม่เหมือนปกตินี่คะ"
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "ประธานองค์การนักเรียน",
+      "Text": "ว่าแต่ แซมมี่คงเข้าใจผิดว่ากำลังเล่นกันอยู่ ดูสนุกมากเลยนะคะ"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "แซมมี่",
+      "Text": "ครืด ครืด..."
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "อามิ",
+      "Text": "เวลาแบบนี้น่ามันเขี้ยวจริงๆ เลย..."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "ขืนเอาแต่วิ่งตามแบบนี้คงไม่จบสิ้นกันสักที เห็นทีต้องใช้ปฏิบัติการหลอกลวงศัตรูแล้วค่ะ"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "หัวหน้าอามิกับคุณครู ช่วยล่อแซมมี่จากทางกราบซ้ายตรงนั้นได้มั้ยคะ?"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "ฉันจะอ้อมไปทางกราบขวาแล้วรออยู่ ถ้าต้อนแซมมี่ไปจนถึงทางตันตรงหัวเรือ ฉันจะกระโจนเข้าจับเองค่ะ"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "อามิ",
+      "Text": "ถ้าพลาดตกทะเลขึ้นมาก็คงแย่... แต่ดูเหมือนจะไม่มีวิธีอื่นแล้วค่ะ"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "อามิ",
+      "Text": "ถ้างั้นก็ฝากด้วยนะคะ คุณครู [USERNAME] ทางนี้ค่ะ"
+    },
+    {
+      "Text": "[s] \"อื้ม ไว้ใจครูได้เลย!\""
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "อามิ",
+      "Text": "แซมมี่... หยุดตรงนั้นนะ!"
+    },
+    {
+      "Text": "[ns] \"ฮึ่ม! ทางนี้!\""
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "แซมมี่",
+      "Text": "...!"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "อามิ",
+      "Text": "แซมมี่ไปสุดทางที่หัวเรือแล้ว..."
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "อามิ",
+      "Text": "ท่านกัปตัน ตอนนี้เลยค่ะ!"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "จับได้..."
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "แซมมี่",
+      "Text": "เมี้ยว!"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "อะ... อ้าว?!"
+    },
+    {
+      "Text": "[ns] \"มินาโตะ!\""
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "อามิ",
+      "Text": "ทะ... ท่านกัปตัน! ไม่เป็นไรใช่มั้ยคะ?!"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "แค่ก... ฉะ... ฉัน... ไม่เป็นไร"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "ฉันไม่ได้ว่ายน้ำไม่เป็นสักหน่อย อีกอย่างน้ำก็ไม่ได้ลึกมากด้วยนี่นา?"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "อามิ",
+      "Text": "แต่ว่า..."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "หัวหน้า ลืมข้อห้ามของโอดิสซีย์ไปแล้วเหรอ? ฉันบอกไปตั้งหลายครั้งแล้วว่าอย่าเข้าใกล้คนจมน้ำ\nที่ลอยตัวว่ายน้ำอยู่ในแนวตั้งน่ะ"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "เอาเป็นว่า... ก่อนอื่นส่งบันไดลงมาให้ฉันจับปีนขึ้นไปก่อนเถอะ"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "อามิ",
+      "Text": "ค่ะ... ค่ะ! รอสักครู่นะคะ จะหย่อนบันไดลงไปเดี๋ยวนี้ค่ะ!"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "แซมมี่",
+      "Text": "เมี้ยว..."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "หืม...?"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "เดี๋ยวก่อน แซมมี่! อันตรายนะ กลับขึ้นไปบนดาดฟ้าเร็ว!"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "แซมมี่",
+      "Text": "งืด... งืด"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "อะไรเนี่ย เป็นห่วงที่ฉันตกน้ำ เลยเข้ามาหาเหรอ?"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "ตัวเองเป็นแมวที่ว่ายน้ำไม่เป็นแท้ๆ... ยังจะมาเป็นห่วงใครอีก"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "แซมมี่",
+      "Text": "เมี้ยววว..."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "ทั้งที่ทำฉันวุ่นวายมาตลอดเช้าแท้ๆ ตอบเก่งจริงๆ เลยนะ..."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "ตลกดีนะ คนที่ว่ายน้ำเป็นกลับกลัวทะเล แต่แมวที่ว่ายน้ำไม่เป็นกลับไม่กลัวทะเลเสียอย่างนั้น"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "คำว่า 'ความกล้าเพราะไม่รู้' คงใช้กับเวลาแบบนี้สินะ?"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "เดี๋ยวนะ แต่เธอก็คงกลัวน้ำเหมือนกัน แค่เห็นน้ำที่จะใช้อาบให้ก็ขยาดแล้วไม่ใช่เหรอ..."
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "แต่เธอเป็นห่วงฉันมากกว่าความกลัวนั้นสินะ"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "ขอบใจนะ แซมมี่"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "แล้วก็ขอโทษด้วยนะ..."
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "อามิ",
+      "Text": "กัปตันคะ หย่อนบันไดช่วยชีวิตลงไปแล้วค่ะ ทางนี้ค่ะ!"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "มินาโตะ",
+      "Text": "เอาละ แซมมี่ ได้เวลากลับแล้ว"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "แซมมี่",
+      "Text": "เมี้ยว..."
+    },
+    {
+      "Text": "ตอนต่อไป;เปลี่ยนใจ"
+    }
+  ],
+  "DialogTW": [
+    {
+      "Text": "第10話;船上的追逐戰"
+    },
+    {
+      "Text": "（在那之後過了幾天）"
+    },
+    {
+      "Text": "（辦完形式上的行政手續，交換了幾份文件之後……）"
+    },
+    {
+      "Text": "（讓薩米從奧德賽學園下船到陸地上的一切準備都完成了）"
+    },
+    {
+      "Text": "奧林帕斯號．島嶼軍官室"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "歡迎光臨，老師。\n……還有聯邦學生會長。"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "亞美",
+      "Text": "歡迎再次來到島嶼。"
+    },
+    {
+      "Text": "[s1] 「好久不見了，兩位。」"
+    },
+    {
+      "Text": "[s2] 「這段期間都還好嗎？」"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "亞美",
+      "Text": "託您的福都很好。"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "亞美",
+      "Text": "雖然由於薩米的去留發生過一些小騷動，\n所幸在「三叉戟」的迅速應對之下沒有演變成大問題。"
+    },
+    {
+      "Text": "[s] 「小騷動？」"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "是的。有一部分學生說捨不得和薩米分開，因而鬧出了一點小糾紛。"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "有學生聽說薩米生病就想嘗試可疑的民間療法，\n還有學生說想在和薩米分開前拿到牠的毛球，企圖擅闖島嶼……"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "亞美",
+      "Text": "就算薩米很會掉毛也不是美麗諾羊，哪能隨時想要毛球就拿得出來呢。"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "不過和我們的擔心相反，一聽說是聯邦學生會做出的決定，大家都乖乖配合了。"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "早知道一開始就該徵求聯邦學生會長的意見了。"
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "聯邦學生會長",
+      "Text": "言重了。"
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "聯邦學生會長",
+      "Text": "我也沒費什麼特別的工夫，只是把名字借給你們而已哦？"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "但多虧如此，我們不必再為了沒有答案的問題爭吵，\n我也能稍微整理對薩米的心情了。"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "看來能讓人接受不合理的手段，果然只有禁忌和習俗呢。"
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "聯邦學生會長",
+      "Text": "……"
+    },
+    {
+      "Text": "[ns] 「所以薩米現在在哪裡……？」"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "亞美",
+      "Text": "這個時間，薩米總是待在同一個地方。"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "亞美",
+      "Text": "吃完早餐後，牠一定會躺在軍官室桌子底下的舊坐墊上睡午覺。"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "亞美",
+      "Text": "現在一定也在這裡……",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "亞美",
+      "Text": "……薩米！？",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "薩，薩米跑到哪裡去了？",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "亞美",
+      "Text": "我，我也不知道……這段期間牠每天都待在這個坐墊上，所以我才會……",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "亞美",
+      "Text": "有沒有人看到薩米？",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 4195501912,
+      "Name": "島嶼部員",
+      "Text": "那個……其實剛才我有看到薩米吃完早餐後跑到甲板上去了……",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 4195501912,
+      "Name": "島嶼部員",
+      "Text": "對不起。我還以為牠只是去晨間散步，所以沒有攔住牠……",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "亞美",
+      "Text": "這還真奇怪。",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "亞美",
+      "Text": "這段期間薩米從來不曾沒睡午覺，今天是吹了什麼風突然跑去散步──",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "難道是察覺到我們要讓牠下船了……？",
+      "Image": "Image/Scenario/popup335.png"
+    },
+    {
+      "Text": "[s] 「難道薩米聽得懂人話嗎？」"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "不是那樣的。\n但是可能是因為年紀不小的關係，牠很會察言觀色。"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "每次要幫牠洗澡或打預防針，薩米總是能立刻察覺然後躲起來。"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "奧德賽學園有很多貓可以鑽進去的狹窄通道，以前牠還曾經消失了1週多……"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "亞美",
+      "Text": "之前姑且不論，現在牠的身體已經衰老，健康可能會出問題。"
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "聯邦學生會長",
+      "Text": "看來現在不是磨蹭的時候了。"
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "聯邦學生會長",
+      "Text": "大家一起出去找找薩米跑到哪裡去了吧。"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "……薩米！"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "亞美",
+      "Text": "薩米，你跑去哪裡了？"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "亞美",
+      "Text": "這次被我逮到就──"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "薩米",
+      "Text": "喵。",
+      "Image": "Image/Scenario/popup334_2.png"
+    },
+    {
+      "Text": "[ns] 「那邊，牠坐在欄杆的繩子上！」"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "大家請等一下。我來引誘牠看看。"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "薩米～你喜歡這個零食吧？"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "過來這邊就給你吃，別待在那種危險的地方，快下來──"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "薩米",
+      "Text": "喵。"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "可惡。"
+    },
+    {
+      "Text": "[ns] 「沿著欄杆……跳到別艘船上了？」"
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "聯邦學生會長",
+      "Text": "牠比外表看起來還要敏捷呢。明明可能會掉進海裡，卻一點也不害怕的樣子。"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "亞美",
+      "Text": "對薩米來說，這所學園複雜的船首結構物就跟專用貓跳台沒兩樣。"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "亞美",
+      "Text": "牠很久以前就在各艘船之間來回，穿梭整個學園……\n說不定最了解學園地理的就是薩米了。"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "先，先追上去吧！別跟丟了！"
+    },
+    {
+      "Text": "（……在那之後，追趕薩米的船上追逐戰仍持續著）"
+    },
+    {
+      "Text": "（但薩米一直往人難以靠近的欄杆或狹窄通道逃跑，怎麼也追不上……）"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "亞美",
+      "Text": "嘿呀！"
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "聯邦學生會長",
+      "Text": "哎呀。"
+    },
+    {
+      "Text": "[s] 「抓到……了嗎？」"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "跑掉了！"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "薩米",
+      "Text": "喵。"
+    },
+    {
+      "Text": "（……甚至還遭到了意想不到的妨礙）"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "亞美",
+      "Text": "哈啊，哈啊……\n請問，薩米有沒有跑來這邊？"
+    },
+    {
+      "CharacterName": 2023230308,
+      "Name": "奧德賽學生",
+      "Text": "薩，薩米……您是說那隻貓嗎？"
+    },
+    {
+      "CharacterName": 2023230308,
+      "Name": "奧德賽學生",
+      "Text": "不好意思，我今天一次都沒看到……"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "奇怪。剛才明明清楚看到牠往這邊的棧橋上逃了。"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "薩米",
+      "Text": "喵。"
+    },
+    {
+      "CharacterName": 2023230308,
+      "Name": "奧德賽學生",
+      "Text": "薩，薩米！不是叫你安靜躲好嗎！"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "亞美",
+      "Text": "你，該不會一直把薩米藏起來吧！？"
+    },
+    {
+      "CharacterName": 2023230308,
+      "Name": "奧德賽學生",
+      "Text": "對，對不起！可是我想在薩米下船前多看牠一眼……"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "薩米",
+      "Text": "喵～",
+      "Image": "Image/Scenario/popup334_7.png"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "亞美",
+      "Text": "站，站住！"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "亞美",
+      "Text": "那，那個……"
+    },
+    {
+      "CharacterName": 3704769125,
+      "Name": "三叉戟部員",
+      "Text": "咦，艦長和副長……還有夏萊的老師也在？"
+    },
+    {
+      "CharacterName": 3704769125,
+      "Name": "三叉戟部員",
+      "Text": "這麼匆忙有什麼事嗎？"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "亞美",
+      "Text": "薩米，一定是往這邊來了吧？"
+    },
+    {
+      "CharacterName": 3704769125,
+      "Name": "三叉戟部員",
+      "Text": "…………"
+    },
+    {
+      "CharacterName": 3704769125,
+      "Name": "三叉戟部員",
+      "Text": "沒有。貓沒有往這個方向來。"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "亞美",
+      "Text": "……真的嗎？"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "哎呀。再怎麼說，必須維持船內軍紀的三叉戟部員們也不可能說謊……"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "薩米",
+      "Text": "喵～"
+    },
+    {
+      "CharacterName": 3704769125,
+      "Name": "三叉戟部員",
+      "Text": "……哎呀，露餡了。"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "亞美",
+      "Text": "連我信任的三叉戟部員們都這樣！"
+    },
+    {
+      "Text": "[s] 「抱歉，借過一下！」"
+    },
+    {
+      "Text": "（……由於部分奧德賽學生藏匿薩米或妨礙路線，追逐戰拖得比預期還要久）"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "亞美",
+      "Text": "哈啊，哈啊……"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "亞美",
+      "Text": "為什麼大家……都要把薩米藏起來呢？\n明明到昨天為止都沒有任何不滿啊！"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "沒有說出來，並不代表沒有不滿吧……"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "不過真沒想到連三叉戟的學生們，都會幫忙把薩米藏起來。"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "為什麼大家都和平常不一樣……"
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "聯邦學生會長",
+      "Text": "想必是因為現在的狀況和平常不一樣吧。"
+    },
+    {
+      "CharacterName": 1539297525,
+      "Name": "聯邦學生會長",
+      "Text": "話說，薩米似乎誤以為這是在玩遊戲，看起來玩得非常開心呢。"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "薩米",
+      "Text": "呼嚕，呼嚕嚕……"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "亞美",
+      "Text": "真是的，每到這種時候就可惡得要命……"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "看來再這樣一味地追下去也沒完沒了，我們採取聲東擊西的作戰吧。"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "可以請亞美副長和老師一起，從那邊的左舷方向把薩米引過去嗎？"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "我會繞到右舷埋伏，等薩米被逼到死路的船首時再撲上去抓住牠。"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "亞美",
+      "Text": "雖然掉進海裡會有點危險……現在也只有這個方法了。"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "亞美",
+      "Text": "那就拜託您了。[USERNAME]老師，請往這邊。"
+    },
+    {
+      "Text": "[s] 「嗯，包在我身上！」"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "亞美",
+      "Text": "薩米……站住！"
+    },
+    {
+      "Text": "[ns] 「嘎哦！在這邊！」"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "薩米",
+      "Text": "……！"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "亞美",
+      "Text": "薩米跑到死路的船首了……"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "亞美",
+      "Text": "艦長，就是現在！"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "抓到──"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "薩米",
+      "Text": "嗚喵！"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "咦，咦！？"
+    },
+    {
+      "Text": "[ns] 「……湊！」"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "亞美",
+      "Text": "艦，艦長！您沒事吧！？"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "噗哈……我，我……沒事。"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "我又不是不會游泳，而且這裡的水也沒那麼深吧？"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "亞美",
+      "Text": "可是……"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "副長，你已經忘了奧德賽的禁忌嗎？\n我說過很多次了，不能靠近在水面上垂直掙扎的溺水者。"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "總之……先放個梯子下來，讓我有東西可以抓著爬上去吧。"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "亞美",
+      "Text": "是……是的！請稍等一下。我馬上放梯子下去！"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "薩米",
+      "Text": "喵啊──"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "嗯……？"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "等等，薩米！這樣很危險耶。快回甲板上去！"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "薩米",
+      "Text": "嗚嗯……嗯。"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "怎麼了？是擔心掉進水裡的我，才靠過來的嗎？"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "明明是隻不會游泳的貓……還擔心別人啊。"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "薩米",
+      "Text": "喵啊啊啊──"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "……害我們折騰了一整個上午，倒是回應得很有精神嘛。"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "真是好笑呢。會游泳的人害怕大海，偏偏不會游泳的貓卻不怕大海。"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "無知者無畏，說的就是這種情況吧？"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "……不對，你應該也很怕水吧。明明光是看到洗澡水就嚇得發抖。"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "但是比起怕水，你更在乎我啊。"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "謝謝你，薩米。"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "還有，對不起……"
+    },
+    {
+      "CharacterName": 3210836661,
+      "Name": "亞美",
+      "Text": "艦長，救生梯已經放下了！請往這邊！"
+    },
+    {
+      "CharacterName": 1479622210,
+      "Name": "湊",
+      "Text": "來，薩米。該回去了。"
+    },
+    {
+      "CharacterName": 1786644361,
+      "Name": "薩米",
+      "Text": "喵啊～"
+    },
+    {
+      "Text": "下一話;變心"
+    }
+  ]
+}

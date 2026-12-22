@@ -1,0 +1,3512 @@
+{
+  "TitleJP": "竜宮への道（１）",
+  "TitleKR": "용궁으로 가는 길 1",
+  "TitleEN": "The Road to the Dragon Palace 1",
+  "TitleTH": "เส้นทางสู่วังมังกร 1",
+  "TitleTW": "前往龍宮之路（１）",
+  "DescJP": "前代未聞、矯正局からの大脱獄の日。ニヤニヤ教授に手引きされたナナミは、土地勘のない場所で放り出された。やむを得ず自力で海を目指すことになるが、陸に不慣れな彼女にとって、その道のりは決して平坦なものではなかった。",
+  "DescKR": "일곱죄수가 탈옥한 그날, 나나미는 어쩔 수 없이 자력으로 바다를 찾아 떠난다. 육지가 익숙하지 않아서 바다로의 길은 순탄치 않다.",
+  "DescEN": "On the day the Seven Prisoners broke out, Nanami was forced to find her way to the sea. Unfamiliar with traveling on land, she finds the journey the furthest possible thing from easy.",
+  "DescTH": "ในวันที่เจ็ดนักโทษหลบหนี นานามิจำใจออกเดินทางสู่ทะเลด้วยตัวเอง เพราะไม่คุ้นเคยกับผืนดิน เส้นทางสู่ทะเลจึงไม่ได้ราบรื่นนัก",
+  "DescTW": "七罪人越獄的那一天，七海不得已只能靠自己踏上尋找大海的旅程。由於不熟悉陸地，通往大海的路途並不順遂。",
+  "DialogJP": [
+    {
+      "Text": "竜宮への道（１）"
+    },
+    {
+      "CharacterName": 1033614413,
+      "Name": "ラジオニュース",
+      "Text": "本日ヴァルキューレ矯正局にて発生した集団脱獄事件に関して、新情報が入りました。"
+    },
+    {
+      "CharacterName": 1033614413,
+      "Name": "ラジオニュース",
+      "Text": "脱走した囚人は計7人で、\n連邦生徒会長失踪の混乱に乗じて脱獄を決行したとのことです。"
+    },
+    {
+      "CharacterName": 1033614413,
+      "Name": "ラジオニュース",
+      "Text": "ヴァルキューレ警察学校は、周囲の全エリアに対し最高レベルの厳戒態勢を――"
+    },
+    {
+      "CharacterName": 2746145574,
+      "Name": "？？？",
+      "Text": "どのチャンネルも、脱獄事件の話ばかりですね。"
+    },
+    {
+      "CharacterName": 2746145574,
+      "Name": "？？？",
+      "Text": "この時間は、クラシック音楽番組を楽しむ予定だったのに……。"
+    },
+    {
+      "CharacterName": 1033614413,
+      "Name": "ラジオニュース",
+      "Text": "……ただいま、ヴァル……矯……局が、緊急声明を……。"
+    },
+    {
+      "CharacterName": 2746145574,
+      "Name": "？？？",
+      "Text": "おや、やっと電波の届かないところまで来ましたか。\nそれでは、ここで解散するとしましょう。"
+    },
+    {
+      "CharacterName": 1327796326,
+      "Name": "アケミ",
+      "Text": "ふう……ようやくちゃんと息ができますわ。"
+    },
+    {
+      "CharacterName": 1327796326,
+      "Name": "アケミ",
+      "Text": "酸素が多すぎて有酸素運動になってしまわないか心配でしたが……。\nやっぱりシャバの空気はいいものですね。"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "ニヤニヤ教授",
+      "Text": "これから何を？"
+    },
+    {
+      "CharacterName": 1327796326,
+      "Name": "アケミ",
+      "Text": "そうですね……まずは、旧友に会いに行こうかと。"
+    },
+    {
+      "CharacterName": 1327796326,
+      "Name": "アケミ",
+      "Text": "獄中生活で筋肉が減ってしまいましたので、\nヘルメット団でラットプルダウンがしたいですわ。"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "ニヤニヤ教授",
+      "Text": "おやおや。それは楽しい旅になりそうですね。"
+    },
+    {
+      "CharacterName": 1419259347,
+      "Name": "カイ",
+      "Text": "こういう場合、普通は感謝の言葉を述べるものだが……。"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "ニヤニヤ教授",
+      "Text": "似合わないことはやめておいた方がいいですよ。\nそれに、あなたに普通は求めていません。"
+    },
+    {
+      "CharacterName": 1419259347,
+      "Name": "カイ",
+      "Text": "ククッ……理解が早くて助かるよ。"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "ニヤニヤ教授",
+      "Text": "それで？これからどうしますか？"
+    },
+    {
+      "CharacterName": 1419259347,
+      "Name": "カイ",
+      "Text": "……そうさな、いくつか考えていたんだが――"
+    },
+    {
+      "CharacterName": 1419259347,
+      "Name": "カイ",
+      "Text": "まずは古き恩を返そうと思っている。それが、[ruby=・]道[/ruby][ruby=・]理[/ruby]というものだろう？"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "ニヤニヤ教授",
+      "Text": "……あなたが世の道理を語る際は、他人にそれを当てはめる時だけ。"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "ニヤニヤ教授",
+      "Text": "誰のことを言っているのかは、大方予想がつきますが……。"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "ニヤニヤ教授",
+      "Text": "いえ、これ以上は余計なお世話ですね。"
+    },
+    {
+      "CharacterName": 1419259347,
+      "Name": "カイ",
+      "Text": "よく分かっているじゃあないか。"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "ニヤニヤ教授",
+      "Text": "ええ、ではよい恩返しを。"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "ニヤニヤ教授",
+      "Text": "さて……。"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "ニヤニヤ教授",
+      "Text": "ほむ、あなたは降りないのですか？"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "ニヤニヤ教授",
+      "Text": "早く出たほうがよいかと。じきに設置した爆弾が爆発します。"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "ここはどこだ……？せめて、海に近いところで降ろしてくれ……。"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "ニヤニヤ教授",
+      "Text": "私はコンサルタントです。\nお手伝いをしてあげることもありますが、運転手ではありませんので。"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "ニヤニヤ教授",
+      "Text": "それに、この車は追跡されています。これ以上の走行は危険ですよ。"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "な、なら！余はどうすればいいのだ！ここがどこかも分からぬし、銭すら……。"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "ニヤニヤ教授",
+      "Text": "あなたはキヴォトスの大洋を恐怖で震え上がらせた\n「[ruby=ちょうすい]潮水[/ruby]の[ruby=こうりゅう]蛟龍[/ruby]」なのでしょう？\nそのくらい、一人で何とかできると思いますが。"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "ニヤニヤ教授",
+      "Text": "私は秒刻みのスケジュールで動いています。\nこれ以上あなたに時間を割くことはできません。それでは。"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "うぅ……。"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "ニヤニヤ教授",
+      "Text": "そうだ。矯正局で鏡くらいは見たことがあるでしょう？"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "ニヤニヤ教授",
+      "Text": "あなたの容姿は目立ちます。\n今ヴァルキューレは血眼になって私たちを探しているので、\nくれぐれも正体は隠しておいた方がいいでしょう。"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "ニヤニヤ教授",
+      "Text": "最後に忠告しておきますが、私のことは探らないように。\nこの借りを返して欲しいときは、私の方から会いに行くので。"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "……。"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "海は……どこだ……。"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "……行ったか。"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "港を探さなくては……だが、ここでは明るすぎて星も見えん……。"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "風も……建物が邪魔でとても読めんぞ……。"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "……やはり陸地は嫌いだ。海……海はどこだ！？"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "海が余を待っているのだ！こんなところで時間を浪費するわけには――！"
+    },
+    {
+      "CharacterName": 2095517069,
+      "Name": "ラーメン屋の店主",
+      "Text": "あいよ！豚骨ラーメンに、ニンニクましまし！"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "（うぅ……）"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "（陸地の食物の分際でやたらといい匂いをさせよって。\n……やはり腹を満たしてから脱獄すべきだったか）"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "（欲しい……だが、銭が……）"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "（いや、海では皆が余に食物を貢いできたではないか！気にすることなどない！）"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "誰か――！"
+    },
+    {
+      "CharacterName": 1921885066,
+      "Name": "コノカ",
+      "Text": "はあ……ただでさえ忙しいのに脱獄事件ってさぁ……。"
+    },
+    {
+      "CharacterName": 574326841,
+      "Name": "公安局の生徒",
+      "Text": "気持ちは分かりますけど……。\n今日初めての食事なんですから、ちゃんと食べましょうよコノカ[ruby=・]さ[/ruby][ruby=・]ん[/ruby]。"
+    },
+    {
+      "CharacterName": 1921885066,
+      "Name": "コノカ",
+      "Text": "コノカさぁ～ん！？あたしが降格したからって、友達気取りかぁ！？"
+    },
+    {
+      "CharacterName": 574326841,
+      "Name": "公安局の生徒",
+      "Text": "じょ、冗談ですって！うぎゃー！暴力反対っ！！"
+    },
+    {
+      "CharacterName": 1921885066,
+      "Name": "コノカ",
+      "Text": "脱獄者の代わりに、お前を病院送りにしてもいいんだけどなぁ？"
+    },
+    {
+      "CharacterName": 574326841,
+      "Name": "公安局の生徒",
+      "Text": "お、お巡りさーん！あ、私たちか……。"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "（ヴァルキューレ……！）"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "（あれはたしか……陸地のトライデントのような存在だったはず。まずい！）"
+    },
+    {
+      "CharacterName": 1921885066,
+      "Name": "コノカ",
+      "Text": "ん？誰か呼んだ？"
+    },
+    {
+      "CharacterName": 574326841,
+      "Name": "公安局の生徒",
+      "Text": "え？今度は幻聴っすか？"
+    },
+    {
+      "CharacterName": 1921885066,
+      "Name": "コノカ",
+      "Text": "んー、ここ数日寝てないからそのせいかも……。"
+    },
+    {
+      "CharacterName": 574326841,
+      "Name": "公安局の生徒",
+      "Text": "ファイトっすよ、[ruby=・]元[/ruby]副局長！\n降格なんてもう慣れっこじゃないですか！"
+    },
+    {
+      "CharacterName": 1921885066,
+      "Name": "コノカ",
+      "Text": "なぁにが慣れっこだ！まだ怒られ足りねぇみたいだなぁ？"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "まったく、どこへ行っても警察ばかり……。"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "あのヴァルキューレとかいうやつら、次から次へと……！\nまるでフナムシではないか！"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "いや、フナムシは磯の香りがする分いくらかマシだな……。\n土臭いやつらに捕まるのはまっぴらごめんだぞ！"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "だが、このまま海まで歩いていくのは難しいか……。"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "……そうだ！"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "矯正局のテレビで、車にタダで乗れる方法を観たことがあるぞ。たしか……。"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "こうして道路沿いで……親指を立てる！"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "……片腕でいいんだよな？それとも両腕？"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "おお、来た！"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "そこの者！地べたを這い回る下賤の民よ。\nこの身に仕える栄誉を授けてやろう！"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "ただちに止まってこうべを垂れるが――"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "およ……！？"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "やはり、両腕だったか？"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "うぅ……腕が痺れる……。"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "ま、待てぇ……！"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "うぅ……喉が渇いたぞ……腹の虫も鳴ってきた……。"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "止まった！"
+    },
+    {
+      "CharacterName": 344348194,
+      "Name": "トラックの運転手A",
+      "Text": "おっ、ヒッチハイクか。どこまで行くんだい？"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "不敬だぞ！余を走らせよったな！"
+    },
+    {
+      "CharacterName": 344348194,
+      "Name": "トラックの運転手A",
+      "Text": "ふ、ふけい？"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "こうして竜王が呼んでおるのだ。貴様の方から馳せ参じるのが筋であろう！\nここが海ならば板歩きの刑だぞ！"
+    },
+    {
+      "CharacterName": 344348194,
+      "Name": "トラックの運転手A",
+      "Text": "竜王……？海……？"
+    },
+    {
+      "CharacterName": 344348194,
+      "Name": "トラックの運転手A",
+      "Text": "そういえば、見ない格好をしているね。どこか遠くの学園から来たのかな？"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "ふん。知らぬなら教えてやろう。余こそは潮水の蛟――"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "ニヤニヤ教授",
+      "Text": "そうだ。矯正局で鏡くらいは見たことがあるでしょう？"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "ニヤニヤ教授",
+      "Text": "あなたの容姿は目立ちます。\n今ヴァルキューレは血眼になって私たちを探しているので、\nくれぐれも正体は隠しておいた方がいいでしょう。"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "こう……。"
+    },
+    {
+      "CharacterName": 344348194,
+      "Name": "トラックの運転手A",
+      "Text": "こう？"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "……高等学校に通う普通の生徒である。"
+    },
+    {
+      "CharacterName": 344348194,
+      "Name": "トラックの運転手A",
+      "Text": "……。"
+    },
+    {
+      "CharacterName": 344348194,
+      "Name": "トラックの運転手A",
+      "Text": "親切に乗せてやろうとしてるのに、その態度はなんだ？\n一人で歩いてるんだな！"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "あっ、えっ……。"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "ま、待てぇ～！"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "そうだ。正体を隠さねばならんのだった……。"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "次からは気をつけよう。矯正局に逆戻りは御免だからな。"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "できるだけ話さぬようにせねば……。"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "……来た！"
+    },
+    {
+      "CharacterName": 1830627640,
+      "Name": "トラックの運転手B",
+      "Text": "なんだ、ヒッチハイクか？"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "（余計なことを言えば疑われる）"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "（怪しまれないよう、慎重に……）"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "ふ、ふふ……。"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "さあ、どうかな……。"
+    },
+    {
+      "CharacterName": 1830627640,
+      "Name": "トラックの運転手B",
+      "Text": "はあ？"
+    },
+    {
+      "CharacterName": 1830627640,
+      "Name": "トラックの運転手B",
+      "Text": "ヒッチハイクじゃないの？"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "あ、えと……。"
+    },
+    {
+      "CharacterName": 1830627640,
+      "Name": "トラックの運転手B",
+      "Text": "ったく、いたずらか。こっちは急いでるんだよ！"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "あ、ああっ……。"
+    },
+    {
+      "CharacterName": 609819678,
+      "Name": "バス運転手",
+      "Text": "あの、お客さん？"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "ん……？"
+    },
+    {
+      "CharacterName": 609819678,
+      "Name": "バス運転手",
+      "Text": "乗らないんですか？今日最後のバスですよ。"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "えっと、その……。"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "よ、余がこんな下賤[ruby=はしけ]な艀に[/ruby]など乗るものか！"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "まあ……タダで乗せるというのなら、考えてやらんこともない。"
+    },
+    {
+      "CharacterName": 609819678,
+      "Name": "バス運転手",
+      "Text": "……。"
+    },
+    {
+      "CharacterName": 609819678,
+      "Name": "バス運転手",
+      "Text": "あ、そうですか。"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "うぅ……これだから陸は……。"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "風も波もない上……何をするにも銭、銭、銭……。"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "早く海に帰らねば……。"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "スヤ……。"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "おわあっ！？"
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "トラックの運転手G",
+      "Text": "お嬢さん、どうされました？"
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "トラックの運転手G",
+      "Text": "こんなところで居眠りして……大丈夫ですか？"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "び、びっくりした……！よ、余を驚かせるとは……無礼だぞ！"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "……うん？これは……磯の香り！"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "おい、この車は海に向かうのか？"
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "トラックの運転手G",
+      "Text": "磯の香り？ああ、さっき魚を載せたからかな。"
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "トラックの運転手G",
+      "Text": "一応海の方には行きますが……。"
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "トラックの運転手G",
+      "Text": "鐘崎港でよければ、お嬢さんも乗っていきます？"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "よい、よい！海であればどこでもな！"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "……よいしょっ！"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "では、しゅっこ――いや、出発だ！"
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "トラックの運転手G",
+      "Text": "（海ならどこでもいいって……）"
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "トラックの運転手G",
+      "Text": "（何かの悩み事でもあるのかな。青春だねぇ）"
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "トラックの運転手G",
+      "Text": "はいはい、出発しますよ。"
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "トラックの運転手G",
+      "Text": "海までは時間がかかるので、ゆっくりしていてくださいね。"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "ナナミ",
+      "Text": "ああ！待つのは問題ない！早いに越したことはないがな！"
+    }
+  ],
+  "DialogKR": [
+    {
+      "Text": "용궁으로 가는 길 1"
+    },
+    {
+      "CharacterName": 1033614413,
+      "Name": "라디오 뉴스",
+      "Text": "발키리 교정국에서의 대규모 탈주 사건에 관하여 자세한 소식이 들어왔습니다."
+    },
+    {
+      "CharacterName": 1033614413,
+      "Name": "라디오 뉴스",
+      "Text": "총학생회장의 실종 이래 혼란스러운 정국을 틈타 교정국에서 일곱 죄수가 탈주하였음이 조금 전 총학생회 성명을 통해 공식으로 확인되었습니다."
+    },
+    {
+      "CharacterName": 1033614413,
+      "Name": "라디오 뉴스",
+      "Text": "발키리 경찰학교에서는 전역에 갑호비상을 발령, 탈주자의 도주 경로를 원천 차단하기로-"
+    },
+    {
+      "CharacterName": 2746145574,
+      "Name": "???",
+      "Text": "역시, 큰일을 벌이고 나면 이런 게 불편하네요."
+    },
+    {
+      "CharacterName": 2746145574,
+      "Name": "???",
+      "Text": "이 시간대의 클래식 음악이 참 좋았는데, 속보 때문에 정규방송이 중지되니 말이죠."
+    },
+    {
+      "CharacterName": 1033614413,
+      "Name": "라디오 뉴스",
+      "Text": "……지금, 발키리 교…… 국에서 성명…… 현장……."
+    },
+    {
+      "CharacterName": 2746145574,
+      "Name": "???",
+      "Text": "호오, 예정대로의 전파 음영지역이군요. 여기서 해산하도록 하죠."
+    },
+    {
+      "CharacterName": 1327796326,
+      "Name": "아케미",
+      "Text": "후우, 갑갑했는데 이제야 좀 낫군요."
+    },
+    {
+      "CharacterName": 1327796326,
+      "Name": "아케미",
+      "Text": "산소가 너무 많아서 강제로 유산소가 될까봐 걱정이지만, 역시 담장 너머가 좋아요."
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "히죽히죽 교수",
+      "Text": "앞으로 계획은 있나요?"
+    },
+    {
+      "CharacterName": 1327796326,
+      "Name": "아케미",
+      "Text": "네에, 물론이죠. 오랜 친구들부터 만나러 가볼 생각이랍니다."
+    },
+    {
+      "CharacterName": 1327796326,
+      "Name": "아케미",
+      "Text": "밀고한 덕분에 옥고로 근손실을 겪었으니, 헬멧단 분들의 몸으로 랫풀다운이라도 해보려고 한답니다."
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "히죽히죽 교수",
+      "Text": "출소 후 계획은 중요하죠. 즐거운 여정이 되시길."
+    },
+    {
+      "CharacterName": 1419259347,
+      "Name": "카이",
+      "Text": "……세간에서는 이럴 때 감사 인사를 한다고 하는 것 같다만."
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "히죽히죽 교수",
+      "Text": "아뇨. 그만두시죠. 당신에게 그런 부분을 요구하거나 기대하지 않으니까요."
+    },
+    {
+      "CharacterName": 1419259347,
+      "Name": "카이",
+      "Text": "큭큭큭……. 이해가 빠른 것은 좋은 일이지."
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "히죽히죽 교수",
+      "Text": "당신은 이제부터 뭘 할 생각이죠."
+    },
+    {
+      "CharacterName": 1419259347,
+      "Name": "카이",
+      "Text": "흐음……. 그렇군. 생각해 둔 것은 몇 가지 있었다만."
+    },
+    {
+      "CharacterName": 1419259347,
+      "Name": "카이",
+      "Text": "해묵은 은원을 청산하는 것이야말로, 마땅한 '인간'의 '도리'가 아닐까 하는데."
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "히죽히죽 교수",
+      "Text": "……당신이 세상의 도덕적 규칙에 대해 이야기할 때에는, 다른 사람에게 그 규칙을 적용해야 할 때뿐이긴 하죠. "
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "히죽히죽 교수",
+      "Text": "그 대상이 누구인지도 짐작이 가지만……."
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "히죽히죽 교수",
+      "Text": "아뇨. 이 이상은 필요 이상의 참견이겠네요. "
+    },
+    {
+      "CharacterName": 1419259347,
+      "Name": "카이",
+      "Text": "잘 알고 있군."
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "히죽히죽 교수",
+      "Text": "네. 부디 즐거운 청산 되시길."
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "히죽히죽 교수",
+      "Text": "그러면……."
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "히죽히죽 교수",
+      "Text": "흐음, 당신은 왜 그대로 있는 거죠?"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "히죽히죽 교수",
+      "Text": "어서 나오시는 게 좋을 거예요. 차에 설치해 둔 소이탄이 곧 터질 거라서요."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "여기 말고 좀 더 바다와 가까운 곳은 없느냐? 이곳은 여에게는 낯선 장소인지라……."
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "히죽히죽 교수",
+      "Text": "저는 컨설턴트고, 가끔씩 심부름꾼까지는 합니다만 택시 기사였던 기억은 없어서요."
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "히죽히죽 교수",
+      "Text": "이미 추적되고 있는 차를 이 이상 몰고 다니는 건 힘들단 말이죠."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "그, 그럼 여는 어쩌란 말이냐? 이곳이 어딘지도 모르고, 여비도 없는데……."
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "히죽히죽 교수",
+      "Text": "키보토스의 대양을 공포에 떨게 한 <조수의 교룡>님 이시잖아요? 그 정도는 알아서 해내실 수 있을 거라고 생각하는데."
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "히죽히죽 교수",
+      "Text": "초 단위로 돌아가는 계획에서 더 이상 여유가 있지는 않으니, 이만 실례하지요."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "으읏……."
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "히죽히죽 교수",
+      "Text": "아 참, 교정국에서 거울 정도는 보고 살았죠?"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "히죽히죽 교수",
+      "Text": "이래저래 눈에 띄는 모습이기도 하고, 지금 발키리에서 열심히 찾아다니고 있으니 정체는 잘 숨기시길."
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "히죽히죽 교수",
+      "Text": "다음에 뵙죠. 절 찾을 필요는 없어요. 빚을 갚고 싶다면, 빚을 받고 싶을 때 제가 먼저 찾아갈 테니."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "정체……."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "바다는 도대체 어느 방향이란 말이냐……"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "……사라졌나."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "항구를 찾아야 하는데, 이곳은 밝아서 길잡이 별을 찾기도 어렵고……."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "바람도…… 건물 사이로 엉켜서 방향을 읽을 수 없어……."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "역시 육지는 싫단 말이다. 바다, 바다, 바다!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "바다가 짐을 기다리는 데 이곳에서 시간을 허비할 수는—!"
+    },
+    {
+      "CharacterName": 2095517069,
+      "Name": "라멘 가게 주인",
+      "Text": "자아, 나왔습니다-! 돈코츠 라멘, 마늘 잔뜩!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "(끄응…….)"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "(육지의 음식 주제에 냄새는 좋단 말이지. 역시 식사는 하고 탈옥할 걸 그랬나……)"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "(몹시 원한다만……. 허나 내탕금이…….)"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "(아니지, 바다에서는 여에게 모두가 음식을 바쳐왔지 않은가! 신경 쓸 것 없겠지!)"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "이보거라—! 게 누구 없—"
+    },
+    {
+      "CharacterName": 1921885066,
+      "Name": "코노카",
+      "Text": "하아, 입맛 없어……. 안 그래도 정신없는데 이젠 탈옥이나 하고 자빠졌어들……. "
+    },
+    {
+      "CharacterName": 574326841,
+      "Name": "공안국 요원",
+      "Text": "그래도 식사는 하셔야죠, 코노카 씨. 계속 대기하다가 이제 첫 끼 아니심까."
+    },
+    {
+      "CharacterName": 1921885066,
+      "Name": "코노카",
+      "Text": "코노카 '씨'?! 아쭈, 이 자식이 강등됐다고 아주 친구먹지?! 응?"
+    },
+    {
+      "CharacterName": 574326841,
+      "Name": "공안국 요원",
+      "Text": "케, 케엑!! 자, 장난임다!! 아악!! 폭력 반대!! "
+    },
+    {
+      "CharacterName": 1921885066,
+      "Name": "코노카",
+      "Text": "이 언니가 강등된 게 웃기면, 넌 2계급 특진시켜줄게 짜샤!!!"
+    },
+    {
+      "CharacterName": 574326841,
+      "Name": "공안국 요원",
+      "Text": "겨, 경찰불러어-!! 으갸악-!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "(바, 발키리……!)"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "(저들이 육지의 트라이던트 같은 존재라고 했었나, 도망쳐야 해!!)"
+    },
+    {
+      "CharacterName": 1921885066,
+      "Name": "코노카",
+      "Text": "응? 누가 부르지 않았나?"
+    },
+    {
+      "CharacterName": 574326841,
+      "Name": "공안국 요원",
+      "Text": "대체 어떤 겁 없는 사람이 이걸 보고 불렀겠어요?"
+    },
+    {
+      "CharacterName": 1921885066,
+      "Name": "코노카",
+      "Text": "에휴, 밥이나 먹자. 며칠 내내 잠을 못 잤더니 귀가 이상한가 봐……."
+    },
+    {
+      "CharacterName": 574326841,
+      "Name": "공안국 요원",
+      "Text": "힘내십쇼 전 부국장님, 강등 하루이틀 일도 아니잖습니까."
+    },
+    {
+      "CharacterName": 1921885066,
+      "Name": "코노카",
+      "Text": "놀리는 게 화난다고 임마, 놀리는 게!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "여기를 가도 경찰, 저기를 가도 경찰……"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "도대체 저 발키리라는 녀석들은 어째서 이렇게 많은 거야? 부두의 갯강구 만큼이나 온갖 곳에 득실거리잖아!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "차라리 갯강구는 바닷 냄새라도 나지, 천박한 흙내음을 풍기는 녀석들에게 붙잡힐 수는 없지."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "아무래도 두 발로 걸어 바다로 가는 건 어려워 보이는데……"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "……아, 그래!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "교정국 TV의 드라마에서 차를 공짜로 탈 수 있는 방법이 있다고 했어. 분명히……."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "고속도로에 서서 엄지를 올리고, 팔을 뻗고!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "음…… 한 팔만 내미는 거였나? 두 팔을 다 들어야 하나?"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "앗, 왔다!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "좋아. 어이, 거기 달려가는 천박한 미물이어. 이 몸을 모실 영광을 누리게 해 주마!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "거기에 멈춰서서 머리를 조아리면—"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "응……?!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "역시, 두 팔 다 들어야 하는 거였나?"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "으으…… 팔 아파아아……."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "자, 잠깐……!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "으으, 이젠 목도 말라. 배도 고프고……."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "멈췄다!!"
+    },
+    {
+      "CharacterName": 344348194,
+      "Name": "화물차 기사 A",
+      "Text": "히치하이크하게? 어디까지 가—"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "이 무엄한 것! 여를 움직이게 만들다니, 버릇이 없구나!"
+    },
+    {
+      "CharacterName": 344348194,
+      "Name": "화물차 기사 A",
+      "Text": "뭐, 뭐어?"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "용왕이 부르는 데, 정위치에 정박하지 않고 먼 발치에서 오라가라 하다니. 여기가 바다였다면 널빤지 걷기형이로다!"
+    },
+    {
+      "CharacterName": 344348194,
+      "Name": "화물차 기사 A",
+      "Text": "용왕……? 바다……?"
+    },
+    {
+      "CharacterName": 344348194,
+      "Name": "화물차 기사 A",
+      "Text": "뭐야. 괴상한 옷차림인데, 어디 먼 학원에서 오기라도 한 거야?"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "이제야 알아보는구나? 친히 알려주지, 이 몸은 조수의 교—"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "히죽히죽 교수",
+      "Text": "아참, 교정국에서 거울 정도는 보고 살았죠?"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "히죽히죽 교수",
+      "Text": "이래저래 눈에 띄는 모습이기도 하고, 지금 발키리에서 열심히 찾아다니고 있으니 정체는 잘 숨기시길."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "교……."
+    },
+    {
+      "CharacterName": 344348194,
+      "Name": "화물차 기사 A",
+      "Text": "교?"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "교육을 받고 있는 평범한 학생이다만. "
+    },
+    {
+      "CharacterName": 344348194,
+      "Name": "화물차 기사 A",
+      "Text": "……."
+    },
+    {
+      "CharacterName": 344348194,
+      "Name": "화물차 기사 A",
+      "Text": "별 이상한 학생 다 보겠네, 차에서 떨어져!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "으으……."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "자, 잠깐 기다려어어!!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "큰일 날 뻔했네……. 정체를 숨겨야 하는데 나도 모르게 버릇대로……"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "다음에는 조심해야겠어. 여기까지 와서 다시 교정국으로 돌아갈 수는 없으니까."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "최대한 말을 아끼며…… 조심조심……."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "온다!"
+    },
+    {
+      "CharacterName": 1830627640,
+      "Name": "화물차 기사 B",
+      "Text": "히치하이킹이야?"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "(함부로 말하면 여를 의심할지도 모르니 최대한 정체를 숨기는 게 좋겠군.)"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "(수상하지 않게, 말을 아끼며……)"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "후, 후, 후……"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "글쎄, 어떨까……?"
+    },
+    {
+      "CharacterName": 1830627640,
+      "Name": "화물차 기사 B",
+      "Text": "엥?"
+    },
+    {
+      "CharacterName": 1830627640,
+      "Name": "화물차 기사 B",
+      "Text": "어디에 가려고 하는 거 아니야? 엄지 들고 차 세웠잖아?"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "그, 그러니까 여는 말하지 않을 테니 맞춰보거라!"
+    },
+    {
+      "CharacterName": 1830627640,
+      "Name": "화물차 기사 B",
+      "Text": "뭐야, 장난치려고 세운 거야? 바빠 죽겠는데 진짜!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "아, 아앗……."
+    },
+    {
+      "CharacterName": 609819678,
+      "Name": "버스 기사",
+      "Text": "저기요? 손님?"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "아? 으응……?"
+    },
+    {
+      "CharacterName": 609819678,
+      "Name": "버스 기사",
+      "Text": "안 타시나요? 이게 오늘 마지막 버스인데요."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "그게, 그러니까……."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "이런 품위 없는 바지선 같은 교통수단을 이 몸이 이용할 리가 없잖아!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "뭐…… 물론 공짜로 태워주겠다고 간청한다면 한 번 쯤은 고려해볼 수도 있지만—"
+    },
+    {
+      "CharacterName": 609819678,
+      "Name": "버스 기사",
+      "Text": "……."
+    },
+    {
+      "CharacterName": 609819678,
+      "Name": "버스 기사",
+      "Text": "네에, 네에. 일 끝나기 전에 별꼴을 다 보네."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "우으으…… 이래서 육지는 싫어……"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "바람도 파도도 없고…… 무얼 하려고 해도 돈이 필요하니까……"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "바다로 돌아가고 싶어……"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "쿠울……."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "으앗?!"
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "화물차 기사 G",
+      "Text": "아가씨, 괜찮아요? 어디 아파요?"
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "화물차 기사 G",
+      "Text": "왜 길가에서 그러고 있어요? 얼마나 이러고 있던 거예요?"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "노, 놀랐잖아! 여를 놀라게 하다니, 무엄한—"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "……바다? 여기서 바다 냄새가 나."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "혹시 이 차, 바다로 가는 것이냐?"
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "화물차 기사 G",
+      "Text": "바다냄새? 아아, 아까 생선 상자를 실어서 그런가."
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "화물차 기사 G",
+      "Text": "바다 쪽으로 가기는 하는데, 조금 돌아서 가는데요."
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "화물차 기사 G",
+      "Text": "카네사키 항구 쪽인데, 괜찮으면 그쪽으로 태워다 줘요?"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "좋다, 좋아! 바다라면 어디든지!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "영차……"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "그럼 출ㅎ…… 출발!"
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "화물차 기사 G",
+      "Text": "(바다라면 어디든지, 라니.)"
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "화물차 기사 G",
+      "Text": "(뭐. 말 못 할 고민이라도 있는 건가. 청춘이구만-)"
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "화물차 기사 G",
+      "Text": "네, 네. 출발합니다."
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "화물차 기사 G",
+      "Text": "바다까지는 시간이 좀 걸릴테니까, 쉬고 있어요."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "나나미",
+      "Text": "물론! 얼마든지 기다릴 수 있다! 빠르면 더 좋겠지만!"
+    }
+  ],
+  "DialogEN": [
+    {
+      "Text": "The Road to the Dragon Palace 1"
+    },
+    {
+      "CharacterName": 1033614413,
+      "Name": "Radio News",
+      "Text": "A massive inmate breakout has rocked the Valkyrie Corrections Bureau."
+    },
+    {
+      "CharacterName": 1033614413,
+      "Name": "Radio News",
+      "Text": "The General Student Council has confirmed that the \"Seven Prisoners\" have escaped the Corrections Bureau, seemingly taking advantage of the unrest following the General Student Council President's disappearance."
+    },
+    {
+      "CharacterName": 1033614413,
+      "Name": "Radio News",
+      "Text": "Valkyrie Police School has issued a state of emergency. Officers are working to block off any escape routes the fugitives could—"
+    },
+    {
+      "CharacterName": 2746145574,
+      "Name": "???",
+      "Text": "I suppose such an uproar was bound to draw attention."
+    },
+    {
+      "CharacterName": 2746145574,
+      "Name": "???",
+      "Text": "I normally enjoy my classical music at this hour, but this \"breaking news\" has flooded all the radio channels."
+    },
+    {
+      "CharacterName": 1033614413,
+      "Name": "Radio News",
+      "Text": "...right now, Valkyrie... Bureau... On site..."
+    },
+    {
+      "CharacterName": 2746145574,
+      "Name": "???",
+      "Text": "Ah ha, so we've finally reached a dead zone. I believe that's a sign that we should part ways."
+    },
+    {
+      "CharacterName": 1327796326,
+      "Name": "Akemi",
+      "Text": "My goodness, it was stuffy. What a relief to finally stretch my legs."
+    },
+    {
+      "CharacterName": 1327796326,
+      "Name": "Akemi",
+      "Text": "There was so much oxygen in there, I was afraid I'd accidentally start doing cardio. I much prefer the fresh air out here."
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "Professor Smug",
+      "Text": "Do you have any future plans?"
+    },
+    {
+      "CharacterName": 1327796326,
+      "Name": "Akemi",
+      "Text": "Yes, of course. I intend to drop in on some old friends."
+    },
+    {
+      "CharacterName": 1327796326,
+      "Name": "Akemi",
+      "Text": "Their loose lips sent me to the Corrections Bureau, and my gains suffered for it. I think I'll practice some lat pulldowns on the Helmet Gang."
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "Professor Smug",
+      "Text": "Community reintegration is always important. Do enjoy yourself."
+    },
+    {
+      "CharacterName": 1419259347,
+      "Name": "Kai",
+      "Text": "...Normally, one would express gratitude in such circumstances."
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "Professor Smug",
+      "Text": "Spare us both. I neither expect nor require any thanks."
+    },
+    {
+      "CharacterName": 1419259347,
+      "Name": "Kai",
+      "Text": "Heh heh heh... I always appreciate someone who's quick on the uptake."
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "Professor Smug",
+      "Text": "What do you plan to do now?"
+    },
+    {
+      "CharacterName": 1419259347,
+      "Name": "Kai",
+      "Text": "Hmm... I have a few possibilities in mind."
+    },
+    {
+      "CharacterName": 1419259347,
+      "Name": "Kai",
+      "Text": "I believe that settling old scores would be the most \"proper\" thing to do."
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "Professor Smug",
+      "Text": "...Whenever you speak of \"proper\" ethics or morals, you only care about applying them to others. "
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "Professor Smug",
+      "Text": "That's not to say that I don't understand..."
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "Professor Smug",
+      "Text": "But that's enough. Any more speculation would be me needlessly prying. "
+    },
+    {
+      "CharacterName": 1419259347,
+      "Name": "Kai",
+      "Text": "You are wise."
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "Professor Smug",
+      "Text": "I am. Do enjoy settling your scores."
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "Professor Smug",
+      "Text": "Now, then..."
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "Professor Smug",
+      "Text": "Hmm, why are you standing there?"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "Professor Smug",
+      "Text": "I suggest you vacate. That bomb I planted in the vehicle will go off in a matter of minutes."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "Where is this place...? At the very least, set me ashore somewhere near the sea."
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "Professor Smug",
+      "Text": "While I am a mere consultant, and occasionally an errand runner, I don't recall opening a taxi service."
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "Professor Smug",
+      "Text": "Besides, this car is being tracked. Driving any further would be dangerous. We've reached the end of the line."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "Th-Then what am I to do?! I know not where I am...and I haven't a single coin to my name!"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "Professor Smug",
+      "Text": "Are you not the Tidal Wyrm who once terrorized the oceans of Kivotos? I would assume you could find your way..."
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "Professor Smug",
+      "Text": "My schedule is planned down to the second. I can't spare you any more time. Farewell."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "Ugh..."
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "Professor Smug",
+      "Text": "One more thing. I'm sure you at least gazed upon a mirror while in the Corrections Bureau, no?"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "Professor Smug",
+      "Text": "You have quite a distinctive look, so I'd advise you to hide your identity. Remember, you have many, many people looking for you."
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "Professor Smug",
+      "Text": "Until next time, then. Don't bother looking for me. If I want that debt repaid, I'll come find you."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "My identity..."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "Where is the sea...?"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "...They're gone."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "I must find a port, but these cursed lights shine so brightly. I fear I cannot look to the stars for guidance."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "And the wind... It has grown gnarled and tangled in these buildings, making it impossible to read..."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "I've always detested the land. To the sea, the sea, the sea!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "The sublime sea is awaiting me, and I haven't a second to spare!"
+    },
+    {
+      "CharacterName": 2095517069,
+      "Name": "Ramen Restaurant Owner",
+      "Text": "Order up! Tonkotsu ramen, extra garlic!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "(Argh...)"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "(Why does land food always smell so good? I really should have packed a snack before escaping...)"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "(As much as I want it... My coffers are rather light...)"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "(No! I shall abstain from payment! At sea, everyone offered me tribute! And they shall again!)"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "Hear me, land-walkers! Is there anyone—?"
+    },
+    {
+      "CharacterName": 1921885066,
+      "Name": "Konoka",
+      "Text": "*sigh* You know, I don't think I can eat... As if things weren't bad enough, now we have a bunch of fugitives... "
+    },
+    {
+      "CharacterName": 574326841,
+      "Name": "Public Peace Bureau Agent",
+      "Text": "You should still eat, Konoka. This is your first meal of the day, and it's so late."
+    },
+    {
+      "CharacterName": 1921885066,
+      "Name": "Konoka",
+      "Text": "Just \"Konoka\"?! What are we, married? I get one demotion and all of a sudden I don't have a title anymore?"
+    },
+    {
+      "CharacterName": 574326841,
+      "Name": "Public Peace Bureau Agent",
+      "Text": "A-Agh! I-I'm joking! It was a prank! Take it easy! "
+    },
+    {
+      "CharacterName": 1921885066,
+      "Name": "Konoka",
+      "Text": "If you're so amused by my downgrade, how about I hand you a \"double-rank\" promotion? The ol' one-two!"
+    },
+    {
+      "CharacterName": 574326841,
+      "Name": "Public Peace Bureau Agent",
+      "Text": "S-Someone call the police! Different police! Aaagh!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "(Valkyrie...!)"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "(The \"Trident\" of the land. I must escape!)"
+    },
+    {
+      "CharacterName": 1921885066,
+      "Name": "Konoka",
+      "Text": "Huh? Did you hear anyone?"
+    },
+    {
+      "CharacterName": 574326841,
+      "Name": "Public Peace Bureau Agent",
+      "Text": "What kind of maniac would want to get YOUR attention?"
+    },
+    {
+      "CharacterName": 1921885066,
+      "Name": "Konoka",
+      "Text": "Whatever. Let's eat. I guess I'm hearing things after losing so much sleep..."
+    },
+    {
+      "CharacterName": 574326841,
+      "Name": "Public Peace Bureau Agent",
+      "Text": "Keep your chin up, uh...\"former\" Deputy Director. This isn't your first time in the doghouse, after all!"
+    },
+    {
+      "CharacterName": 1921885066,
+      "Name": "Konoka",
+      "Text": "There you go again! You got a smart mouth, don't you?"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "Police in my wake, police over yonder..."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "Why are there so many of these wretched Valkyries? They're like barnacles, covering every surface!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "No, that was too kind. At least barnacles smell of the sea. I refuse to be caught by these dirty land-dwellers."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "Though walking all the way to the ocean may prove a challenge..."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "...Eureka!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "I caught a televised program at the Corrections Bureau. It mentioned a way to ride a car for free... Or so I recall."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "All I need to do is find a highway, reach out to a generous soul, and point a thumb upward!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "Hm... Was it with one arm? Or should I use both?"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "Oh, here comes a carriage!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "Excellent. You there, lowly wheeled creature. I shall give you the honor of escorting me!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "Now, this is where you kneel and bow your—"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "Huh...?!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "I suppose I could try BOTH arms..."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "Ugh... My arms ache... I grow weary..."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "H-Hold on! Listen!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "Argh, all that shouting has left me parched in addition to being ravenous..."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "Aid! At last!"
+    },
+    {
+      "CharacterName": 344348194,
+      "Name": "Truck Driver A",
+      "Text": "So, you a hitchhiker? Where do you need—"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "Insolence! How dare you make me run all this way! Surely, you know not your place!"
+    },
+    {
+      "CharacterName": 344348194,
+      "Name": "Truck Driver A",
+      "Text": "\"In...sole\" what?"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "The Dragonlord summons aid, and you make her march to YOU? Were this the sea, I'd have you walk the plank!"
+    },
+    {
+      "CharacterName": 344348194,
+      "Name": "Truck Driver A",
+      "Text": "Dragon...lord?"
+    },
+    {
+      "CharacterName": 344348194,
+      "Name": "Truck Driver A",
+      "Text": "You got one heck of an outfit there. Are you going to a costume party, or are you from some far-off private school with weird taste?"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "At last, you recognize the greatness in front of you. I am the Tidal—!"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "Professor Smug",
+      "Text": "One more thing. I'm sure you at least had a chance to gaze upon a mirror while in the Corrections Bureau, no?"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "Professor Smug",
+      "Text": "You have quite a distinctive look, so I'd advise you to hide your identity. Remember, you have many, many people looking for you."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "Wyr... Ugh..."
+    },
+    {
+      "CharacterName": 344348194,
+      "Name": "Truck Driver A",
+      "Text": "\"Were\"?"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "Were...you going to interrogate me all night?! I'm a NORMAL student who does normal things. "
+    },
+    {
+      "CharacterName": 344348194,
+      "Name": "Truck Driver A",
+      "Text": "..."
+    },
+    {
+      "CharacterName": 344348194,
+      "Name": "Truck Driver A",
+      "Text": "The hell you are! Let go of my door!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "Ugh..."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "P-Please halt!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "That was close... I was supposed to be incognito. But I fell victim to my old habits."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "I must be more careful next time. I shall not be thrown back into the Corrections Bureau after making it this far."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "Say little... Be \"normal\"... Careful, now..."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "Ahoy! Another!"
+    },
+    {
+      "CharacterName": 1830627640,
+      "Name": "Truck Driver B",
+      "Text": "So, you're hitchhiking?"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "(They may grow suspicious if I say too much, so I should hide my true identity.)"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "(Don't be suspicious, reveal little... Keep an air of mystery...)"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "Hu, hu, hu..."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "I wonder. Wouldn't YOU like to know...?"
+    },
+    {
+      "CharacterName": 1830627640,
+      "Name": "Truck Driver B",
+      "Text": "Eh?"
+    },
+    {
+      "CharacterName": 1830627640,
+      "Name": "Truck Driver B",
+      "Text": "Aren't you trying to go somewhere? You stuck a thumb out and stopped me."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "I-I won't say! Figure it out for yourself!"
+    },
+    {
+      "CharacterName": 1830627640,
+      "Name": "Truck Driver B",
+      "Text": "Oh, come on, is this a prank? I got deadlines, you know?!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "O-Oh..."
+    },
+    {
+      "CharacterName": 609819678,
+      "Name": "Bus Driver",
+      "Text": "Miss? Oh, Miss?"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "Huh? Whuh...?"
+    },
+    {
+      "CharacterName": 609819678,
+      "Name": "Bus Driver",
+      "Text": "Are you getting on? This is the last bus of the day."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "Oh, ah... Indeed. About that..."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "I couldn't possibly board such a pitiful little barge!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "Of course... If you were to insist on my company, I would consider a COMPLIMENTARY voyage..."
+    },
+    {
+      "CharacterName": 609819678,
+      "Name": "Bus Driver",
+      "Text": "..."
+    },
+    {
+      "CharacterName": 609819678,
+      "Name": "Bus Driver",
+      "Text": "Yeah, yeah. You see all kinds this late at night..."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "Urrrgh... This is why I abhor the infernal land..."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "No wind, no waves... And everything requires coin, coin, coin..."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "I wish to return to the sea..."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "Zzz..."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "Aah?!"
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "Truck Driver G",
+      "Text": "Are you all right, miss? Are you sick?"
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "Truck Driver G",
+      "Text": "What are you doing sleeping on the sidewalk? How long have you been here?"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "Y-You startled me! How dare you approach—!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "...Did I make it to the ocean? I smell the briny seas."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "You there! Is this vessel bound for the sea?"
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "Truck Driver G",
+      "Text": "Uh... I suppose that \"sea\" smell was all these fish. I ship them...logistics, and all that."
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "Truck Driver G",
+      "Text": "So, yeah, I suppose I'm heading to the ocean, but in a roundabout way..."
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "Truck Driver G",
+      "Text": "More specifically, I'm dropping by Kanesaki Port. You need a ride?"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "Splendid, splendid! Any port in a storm, as they say!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "Heave-ho..."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "Anchors aw—I mean, release the parking brake! Full speed ahead!"
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "Truck Driver G",
+      "Text": "(She just wants to get to the sea, huh?)"
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "Truck Driver G",
+      "Text": "(It looks like she's going through a lot. Oh, to be young...)"
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "Truck Driver G",
+      "Text": "All right, off we go."
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "Truck Driver G",
+      "Text": "It'll take a while until we hit the port, so catch some shut-eye."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "Nanami",
+      "Text": "Indeed! And I shall wait, in a very normal way, for as long as we need! Though the faster, the better, good man!"
+    }
+  ],
+  "DialogTH": [
+    {
+      "Text": "เส้นทางสู่วังมังกร 1"
+    },
+    {
+      "CharacterName": 1033614413,
+      "Name": "ข่าววิทยุ",
+      "Text": "เราได้รับรายละเอียดเพิ่มเติมเกี่ยวกับเหตุหลบหนีครั้งใหญ่จากสำนักควบคุมวัลคิรี่แล้วค่ะ"
+    },
+    {
+      "CharacterName": 1033614413,
+      "Name": "ข่าววิทยุ",
+      "Text": "เมื่อสักครู่นี้ องค์การนักเรียนได้ออกแถลงการณ์ยืนยันอย่างเป็นทางการว่า\nเจ็ดอาชญากรได้อาศัยความ วุ่นวายทางการเมืองนับตั้งแต่ประธานองค์การนักเรียนหายตัวไป\nแล้วหลบหนีออกจากสำนักควบคุมค่ะ"
+    },
+    {
+      "CharacterName": 1033614413,
+      "Name": "ข่าววิทยุ",
+      "Text": "สถาบันฝึกตำรวจวัลคิรี่ประกาศภาวะฉุกเฉินระดับสูงสุดทั่วพื้นที่ เพื่อสกัดเส้นทางของผู้หลบหนีตั้งแต่\nต้นทาง..."
+    },
+    {
+      "CharacterName": 2746145574,
+      "Name": "???",
+      "Text": "พอก่อเรื่องใหญ่แล้ว ก็ต้องมาลำบากกับอะไรแบบนี้สินะคะ"
+    },
+    {
+      "CharacterName": 2746145574,
+      "Name": "???",
+      "Text": "เพลงคลาสสิกช่วงเวลานี้เพราะมากแท้ๆ แต่รายการปกติกลับต้องหยุดออกอากาศเพราะข่าวด่วนเสียได้"
+    },
+    {
+      "CharacterName": 1033614413,
+      "Name": "ข่าววิทยุ",
+      "Text": "...ขณะนี้ สำนักควบ... วัลคิรี่ได้แถลง... ณ ที่เกิดเหตุ..."
+    },
+    {
+      "CharacterName": 2746145574,
+      "Name": "???",
+      "Text": "โอ้ เข้าสู่เขตอับสัญญาณตามแผนแล้วสินะคะ แยกย้ายกันตรงนี้เถอะค่ะ"
+    },
+    {
+      "CharacterName": 1327796326,
+      "Name": "อาเคมิ",
+      "Text": "เฮ้อ อึดอัดมาตั้งนาน ค่อยรู้สึกดีขึ้นหน่อยค่ะ"
+    },
+    {
+      "CharacterName": 1327796326,
+      "Name": "อาเคมิ",
+      "Text": "ตรงนี้ออกซิเจนเยอะจนดิฉันกลัวว่าจะถูกบังคับให้คาร์ดิโอ แต่ข้างนอกกำแพงนี่ก็ดีจริงๆ ค่ะ"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "ศาสตราจารย์ยิ้มหวาน",
+      "Text": "จากนี้มีแผนจะทำอะไรมั้ยคะ?"
+    },
+    {
+      "CharacterName": 1327796326,
+      "Name": "อาเคมิ",
+      "Text": "มีแน่นอนอยู่แล้วค่ะ ดิฉันว่าจะไปหาเพื่อนเก่าก่อนน่ะค่ะ"
+    },
+    {
+      "CharacterName": 1327796326,
+      "Name": "อาเคมิ",
+      "Text": "พวกนั้นแจ้งเบาะแสจนดิฉันต้องติดคุกและสูญเสียกล้ามเนื้อไป ดิฉันเลยว่าจะเอาตัว\nพวกแก๊งหมวกกันน็อกมาฝึกแลทพูลดาวน์สักหน่อยค่ะ"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "ศาสตราจารย์ยิ้มหวาน",
+      "Text": "แผนหลังออกจากคุกเป็นเรื่องสำคัญนะคะ ขอให้เดินทางอย่างสนุกค่ะ"
+    },
+    {
+      "CharacterName": 1419259347,
+      "Name": "ไค",
+      "Text": "ได้ยินว่าปกติแล้วจะกล่าวขอบคุณกันในเวลาแบบนี้สินะ..."
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "ศาสตราจารย์ยิ้มหวาน",
+      "Text": "ไม่ค่ะ ไม่ต้องหรอก ฉันไม่ได้เรียกร้องหรือคาดหวังเรื่องแบบนั้นจากคุณอยู่แล้ว"
+    },
+    {
+      "CharacterName": 1419259347,
+      "Name": "ไค",
+      "Text": "หึหึหึ... เข้าใจอะไรได้เร็วก็ดี"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "ศาสตราจารย์ยิ้มหวาน",
+      "Text": "แล้วคุณคิดจะทำอะไรต่อจากนี้เหรอคะ?"
+    },
+    {
+      "CharacterName": 1419259347,
+      "Name": "ไค",
+      "Text": "อืม... นั่นสินะ ก็คิดไว้หลายอย่างอยู่หรอก"
+    },
+    {
+      "CharacterName": 1419259347,
+      "Name": "ไค",
+      "Text": "แต่การสะสางบุญคุณความแค้นเก่าๆ คือ 'หน้าที่' ที่ 'มนุษย์' พึงกระทำไม่ใช่เหรอ?"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "ศาสตราจารย์ยิ้มหวาน",
+      "Text": "คุณจะพูดถึงกฎศีลธรรมของโลก ก็ต่อเมื่อต้องเอากฎนั้นไปใช้กับคนอื่นเท่านั้นละค่ะ..."
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "ศาสตราจารย์ยิ้มหวาน",
+      "Text": "ถึงจะพอเดาได้ว่าหมายถึงใครก็เถอะ..."
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "ศาสตราจารย์ยิ้มหวาน",
+      "Text": "ไม่สิ ถ้าพูดมากกว่านี้คงจะก้าวก่ายเกินความจำเป็นแล้วละค่ะ"
+    },
+    {
+      "CharacterName": 1419259347,
+      "Name": "ไค",
+      "Text": "รู้ตัวดีนี่นา"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "ศาสตราจารย์ยิ้มหวาน",
+      "Text": "ค่ะ ขอให้สะสางให้สนุกนะคะ"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "ศาสตราจารย์ยิ้มหวาน",
+      "Text": "ถ้างั้นก็..."
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "ศาสตราจารย์ยิ้มหวาน",
+      "Text": "หืม ทำไมคุณยังอยู่ตรงนั้นล่ะคะ?"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "ศาสตราจารย์ยิ้มหวาน",
+      "Text": "รีบออกมาดีกว่านะคะ ระเบิดเพลิงที่ติดตั้งไว้ในรถกำลังจะระเบิดแล้วค่ะ"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "ไม่มีที่อื่นที่ใกล้ทะเลกว่านี้เหรอ? เราไม่คุ้นเคยกับที่นี่เลย..."
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "ศาสตราจารย์ยิ้มหวาน",
+      "Text": "ฉันเป็นที่ปรึกษา และบางครั้งก็รับทำธุระให้ด้วย แต่ไม่เห็นจะจำได้ว่าเคยเป็นคนขับแท็กซี่นะคะ"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "ศาสตราจารย์ยิ้มหวาน",
+      "Text": "จะให้ขับรถที่ถูกติดตามอยู่แล้วต่อไปมากกว่านี้ก็คงจะลำบากนะคะ"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "ถะ... ถ้างั้นจะให้เราทำยังไงล่ะ? เราไม่รู้ด้วยซ้ำว่าที่นี่คือที่ไหน แถมไม่มีเงินเดินทางอีก..."
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "ศาสตราจารย์ยิ้มหวาน",
+      "Text": "คุณคือท่าน <มังกรแห่งคลื่นสมุทร> ผู้ทำให้มหาสมุทรแห่งคิโวทอสสั่นสะท้านด้วยความกลัว\nไม่ใช่เหรอคะ? เรื่องแค่นี้ ฉันคิดว่าคุณน่าจะจัดการเองได้นะคะ"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "ศาสตราจารย์ยิ้มหวาน",
+      "Text": "แผนนี้ต้องทำทุกอย่างให้ตรงเวลาเป็นวินาที แล้วตอนนี้ฉันก็ไม่มีเวลาเหลือแล้ว ขอตัวก่อนนะคะ"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "อึก..."
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "ศาสตราจารย์ยิ้มหวาน",
+      "Text": "อ้อ จริงสิ ตอนอยู่สำนักควบคุม อย่างน้อยก็คงเคยส่องกระจกอยู่ใช่มั้ยคะ?"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "ศาสตราจารย์ยิ้มหวาน",
+      "Text": "รูปลักษณ์ของคุณสะดุดตาอยู่ไม่น้อย แถมตอนนี้วัลคิรี่ก็กำลังตามหากันอย่างแข็งขัน เพราะงั้นปกปิดตัวตนให้ดีด้วยนะคะ"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "ศาสตราจารย์ยิ้มหวาน",
+      "Text": "แล้วพบกันใหม่ค่ะ ไม่ต้องตามหาฉันหรอกนะคะ ถ้าอยากชดใช้หนี้บุญคุณละก็ เมื่อไรที่ฉันอยากทวง ฉันจะไปหาคุณเอง"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "ตัวตน..."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "ทะเลอยู่ทางไหนกันแน่นะ..."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "ไปซะแล้ว..."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "เราต้องหาท่าเรือให้เจอ แต่ที่นี่สว่างจนมองหาดาวนำทางได้ยากเหลือเกิน..."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "แม้แต่ลมก็... พัดปั่นป่วนอยู่ระหว่างตึกจนอ่านทิศทางไม่ออกเลย..."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "เราไม่ชอบบนบกจริงๆ นั่นละ ทะเล ทะเล ทะเล!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "ทะเลกำลังรอเราอยู่ จะมัวเสียเวลาอยู่ที่นี่ไม่ได้...!"
+    },
+    {
+      "CharacterName": 2095517069,
+      "Name": "เจ้าของร้านราเม็ง",
+      "Text": "เอาละ ได้แล้วค่ะ! ราเม็งทงคตสึ ใส่กระเทียมจุใจ!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "(อืม...)"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "(เป็นอาหารบนบกแท้ๆ แต่กลิ่นหอมดีเสียจริง รู้งี้น่าจะกินข้าวก่อนแหกคุกออกมา...)"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "(อยากกินเหลือเกิน... แต่เงินในคลังของเรานี่สิ...)"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "(ไม่สิ ตอนอยู่ในทะเล ใครๆ ก็เอาอาหารมาให้เรานี่นา! งั้นก็ไม่ต้องกังวลหรอก!)"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "นี่...! มีใครอยู่บ้าง..."
+    },
+    {
+      "CharacterName": 1921885066,
+      "Name": "โคโนกะ",
+      "Text": "เฮ้อ ไม่อยากอาหารเลย... แค่นี้ก็วุ่นวายจะแย่อยู่แล้ว พวกนั้นยังจะมาแหกคุกกันอีก..."
+    },
+    {
+      "CharacterName": 574326841,
+      "Name": "เจ้าหน้าที่กรมความมั่นคงสาธารณะ",
+      "Text": "แต่ยังไงก็ต้องกินนะคะ คุณโคโนกะ ที่ผ่านมาต้องสแตนด์บายอยู่ตลอด เพิ่งจะได้กินมื้อแรกเองนี่คะ?"
+    },
+    {
+      "CharacterName": 1921885066,
+      "Name": "โคโนกะ",
+      "Text": "เรียกว่า 'คุณ' โคโนกะเหรอ?! แหม พอฉันโดนลดตำแหน่ง ก็ทำมาตีตนเสมอกันเลยนะ?! เฮอะ?"
+    },
+    {
+      "CharacterName": 574326841,
+      "Name": "เจ้าหน้าที่กรมความมั่นคงสาธารณะ",
+      "Text": "อั้ก... แอ้ก!! ละ... ล้อเล่นค่ะ!! อ๊าก!! ไม่เอาความรุนแรงสิคะ!!"
+    },
+    {
+      "CharacterName": 1921885066,
+      "Name": "โคโนกะ",
+      "Text": "ถ้าเห็นพี่สาวคนนี้โดนลดตำแหน่งแล้วมันน่าขำนัก ฉันจะเลื่อนยศให้เธอเป็นกรณีพิเศษ 2 ขั้นเลย ยัยตัวแสบ!!!"
+    },
+    {
+      "CharacterName": 574326841,
+      "Name": "เจ้าหน้าที่กรมความมั่นคงสาธารณะ",
+      "Text": "ชะ... ช่วยเรียกตำรวจที!! อ๊าก!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "(วะ... วัลคิรี่...!)"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "(เคยได้ยินว่าพวกนั้นเป็นเหมือนไทรเดนต์บนบก ต้องหนีแล้ว!!)"
+    },
+    {
+      "CharacterName": 1921885066,
+      "Name": "โคโนกะ",
+      "Text": "หืม? เมื่อกี้มีใครเรียกหรือเปล่า?"
+    },
+    {
+      "CharacterName": 574326841,
+      "Name": "เจ้าหน้าที่กรมความมั่นคงสาธารณะ",
+      "Text": "เห็นอยู่ในสภาพแบบนี้แล้ว ใครจะกล้าเรียกล่ะคะ?"
+    },
+    {
+      "CharacterName": 1921885066,
+      "Name": "โคโนกะ",
+      "Text": "เฮ้อ งั้นก็กินข้าวกันเถอะ ไม่ได้นอนมาหลายวัน สงสัยหูจะเพี้ยนไปแล้ว..."
+    },
+    {
+      "CharacterName": 574326841,
+      "Name": "เจ้าหน้าที่กรมความมั่นคงสาธารณะ",
+      "Text": "สู้ๆ นะคะ ท่านอดีตรองหัวหน้ากรมฯ การโดนลดตำแหน่งก็ไม่ใช่เรื่องใหม่สักหน่อยนี่คะ"
+    },
+    {
+      "CharacterName": 1921885066,
+      "Name": "โคโนกะ",
+      "Text": "ที่ฉันโมโหก็เพราะเธอเอาแต่ล้อนี่ละ ยัยตัวแสบ! เพราะเธอเอาแต่ล้อไง!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "ไปทางนี้ก็เจอตำรวจ ไปทางโน้นก็เจอตำรวจ..."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "ทำไมพวกที่เรียกว่าวัลคิรี่ถึงได้เยอะขนาดนี้นะ? ยั้วเยี้ยไปทั่วเหมือนแมลงสาบทะเลตามท่าเรือเลย!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "อย่างน้อยแมลงสาบทะเลก็ยังมีกลิ่นทะเล เราจะยอมให้พวกที่ส่งกลิ่นดินต่ำต้อยนี่จับไปไม่ได้"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "เห็นทีคงจะเดินไปทะเลด้วยสองเท้าได้ยากซะแล้วสิ..."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "อ้อ... จริงสิ!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "ในละครที่ดูทาง TV ของสำนักควบคุม บอกว่ามีวิธีนั่งรถฟรีอยู่ จำได้ว่า..."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "ต้องไปยืนบนทางด่วน ชูนิ้วโป้ง แล้วยื่นแขนออกไป!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "อืม... แค่ยื่นแขนข้างเดียวหรือเปล่านะ? หรือต้องยกแขนทั้งสองข้างเลย?"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "อ๊ะ มาแล้ว!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "ดีละ นี่ เจ้าสิ่งมีชีวิตต่ำต้อยที่กำลังแล่นอยู่ตรงนั้น เราจะมอบเกียรติให้เจ้าได้รับใช้เราเอง!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "จงหยุดอยู่ตรงนั้น แล้วก้มหัวคำนับ..."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "หืม...?!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "หรือว่าต้องยกแขนทั้งสองข้างจริงๆ?"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "อึก... เมื่อยแขนแล้ววว..."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "ดะ... เดี๋ยว...!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "อึก... ตอนนี้คอแห้งแล้วด้วย หิวก็หิว..."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "หยุดแล้ว!!"
+    },
+    {
+      "CharacterName": 344348194,
+      "Name": "คนขับรถบรรทุก A",
+      "Text": "จะขอติดรถไปด้วยเหรอ? แล้วจะไปไหน..."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "เจ้าคนบังอาจ! กล้าทำให้เราต้องขยับไปหา ช่างไร้มารยาทเสียจริง!"
+    },
+    {
+      "CharacterName": 344348194,
+      "Name": "คนขับรถบรรทุก A",
+      "Text": "วะ... ว่าไงนะ?"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "ราชามังกรเรียกทั้งที แต่กลับไม่จอดเทียบให้ตรงจุด แล้วสั่งให้เราเดินเท้าเข้าไปหาจากที่ไกลๆ อีก ถ้าที่นี่เป็นทะเลละก็ เราจะลงโทษให้เดินบนกระดานเรือเสียเลย!"
+    },
+    {
+      "CharacterName": 344348194,
+      "Name": "คนขับรถบรรทุก A",
+      "Text": "ราชามังกร...? ทะเล...?"
+    },
+    {
+      "CharacterName": 344348194,
+      "Name": "คนขับรถบรรทุก A",
+      "Text": "อะไรเนี่ย แต่งตัวประหลาดเชียว มาจากโรงเรียนที่ไหนไกลๆ หรือไง?"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "เพิ่งจะรู้ตัวเหรอ? เราจะบอกให้ฟังด้วยตัวเอง เราคือมังกรแห่งคลื่นสมุ..."
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "ศาสตราจารย์ยิ้มหวาน",
+      "Text": "อ้อ จริงสิ ตอนอยู่สำนักควบคุม อย่างน้อยก็คงเคยส่องกระจกอยู่ใช่มั้ยคะ?"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "ศาสตราจารย์ยิ้มหวาน",
+      "Text": "รูปลักษณ์ของคุณสะดุดตาอยู่ไม่น้อย แถมตอนนี้วัลคิรี่ก็กำลังตามหากันอย่างแข็งขัน เพราะงั้นปกปิดตัวตนให้ดีด้วยนะคะ"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "สมุ..."
+    },
+    {
+      "CharacterName": 344348194,
+      "Name": "คนขับรถบรรทุก A",
+      "Text": "สมุ...?"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "สมุดเรียนไง สมุดเรียนเป็นของคู่กับนักเรียนอยู่แล้ว เราก็แค่นักเรียนธรรมดาที่กำลังศึกษาอยู่เท่านั้นละ "
+    },
+    {
+      "CharacterName": 344348194,
+      "Name": "คนขับรถบรรทุก A",
+      "Text": "..."
+    },
+    {
+      "CharacterName": 344348194,
+      "Name": "คนขับรถบรรทุก A",
+      "Text": "เจอแต่นักเรียนแปลกๆ จริงๆ ถอยไปให้ห่างจากรถเลยนะ!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "อึก..."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "ดะ... เดี๋ยวก่อนนน!!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "เกือบไปแล้ว... ต้องปิดบังตัวตนแท้ๆ แต่เผลอพูดตามความเคยชินจนได้..."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "คราวหน้าต้องระวังแล้วละ เรามาไกลถึงนี่ จะให้กลับไปสำนักควบคุมอีกไม่ได้หรอก"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "พูดให้น้อยที่สุด... ระวัง ระวังไว้..."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "มาแล้ว!"
+    },
+    {
+      "CharacterName": 1830627640,
+      "Name": "คนขับรถบรรทุก B",
+      "Text": "จะโบกรถเหรอ?"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "(ถ้าพูดอะไรพล่อยๆ อาจทำให้อีกฝ่ายสงสัยเราได้ ปิดบังตัวตนให้มากที่สุดดีกว่า)"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "(พูดให้น้อยเข้าไว้ อย่าให้ดูน่าสงสัย...)"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "ฮุ ฮุ ฮุ..."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "นั่นสินะ จะใช่หรือเปล่าน้า...?"
+    },
+    {
+      "CharacterName": 1830627640,
+      "Name": "คนขับรถบรรทุก B",
+      "Text": "เอ๋?"
+    },
+    {
+      "CharacterName": 1830627640,
+      "Name": "คนขับรถบรรทุก B",
+      "Text": "จะไปที่ไหนไม่ใช่เหรอไง? ก็เห็นชูนิ้วโป้งโบกให้รถหยุดนี่?"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "คะ... คือว่า เราไม่บอกหรอก ลองทายดูสิ!"
+    },
+    {
+      "CharacterName": 1830627640,
+      "Name": "คนขับรถบรรทุก B",
+      "Text": "อะไรล่ะนั่น เรียกให้จอดเพื่อจะเล่นตลกเหรอ? คนเขายิ่งยุ่งๆ อยู่ ให้ตายสิ!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "วะ... ว้าก..."
+    },
+    {
+      "CharacterName": 609819678,
+      "Name": "คนขับรถบัส",
+      "Text": "ขอโทษนะครับ คุณผู้โดยสาร?"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "หะ? หืม...?"
+    },
+    {
+      "CharacterName": 609819678,
+      "Name": "คนขับรถบัส",
+      "Text": "ไม่ขึ้นเหรอครับ? นี่รถเที่ยวสุดท้ายของวันนี้แล้วนะครับ"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "คือว่า... เอ่อ..."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "คนอย่างเราจะไปใช้พาหนะที่ไร้รสนิยมอย่างกับเรือบรรทุกสินค้าแบบนี้ได้ยังไง!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "ก็... ถ้าอ้อนวอนขอให้เราขึ้นฟรีๆ เราก็อาจลองพิจารณาดูสักครั้งหรอกนะ..."
+    },
+    {
+      "CharacterName": 609819678,
+      "Name": "คนขับรถบัส",
+      "Text": "..."
+    },
+    {
+      "CharacterName": 609819678,
+      "Name": "คนขับรถบัส",
+      "Text": "เอาตามที่สบายใจเถอะครับ ก่อนเลิกงานยังจะได้เจออะไรแปลกๆ อีกนะ"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "อึกก... เพราะแบบนี้ไงเราถึงไม่ชอบบนบก..."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "ไม่มีทั้งสายลม ทั้งเกลียวคลื่น... จะทำอะไรก็ต้องใช้เงิน..."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "อยากกลับทะเลจัง..."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "คร่อก..."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "เหวอ?!"
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "คนขับรถบรรทุก G",
+      "Text": "คุณหนู เป็นอะไรหรือเปล่าครับ? ไม่สบายตรงไหนหรือเปล่า?"
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "คนขับรถบรรทุก G",
+      "Text": "ทำไมถึงมาอยู่ข้างทางแบบนี้ล่ะครับ? อยู่แบบนี้มานานแค่ไหนแล้ว?"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "ตะ... ตกใจหมดเลย! กล้าทำให้เราตกใจ ช่างบังอาจ..."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "ทะเล...? มีกลิ่นทะเลมาจากตรงนี้"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "รถคันนี้จะไปทะเลเหรอ?"
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "คนขับรถบรรทุก G",
+      "Text": "กลิ่นทะเล? อ๋อ เป็นเพราะเมื่อกี้บรรทุกลังปลามาหรือเปล่านะ"
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "คนขับรถบรรทุก G",
+      "Text": "ก็จะไปทางทะเลอยู่หรอกครับ แต่ต้องอ้อมไปหน่อย"
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "คนขับรถบรรทุก G",
+      "Text": "ไปแถวท่าเรือคาเนะซากิน่ะครับ ถ้าไม่รังเกียจ ให้ไปส่งแถวนั้นมั้ยครับ?"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "ดี ดีเลย! ขอแค่เป็นทะเล จะที่ไหนก็ได้!"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "ฮึบ..."
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "ถ้างั้นก็ออกระ... ออกรถได้!"
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "คนขับรถบรรทุก G",
+      "Text": "(ขอแค่เป็นทะเล จะที่ไหนก็ได้งั้นเหรอ)"
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "คนขับรถบรรทุก G",
+      "Text": "(คงมีเรื่องกลุ้มใจที่บอกใครไม่ได้ วัยรุ่นนี่นะ...)"
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "คนขับรถบรรทุก G",
+      "Text": "ครับๆ จะไปเดี๋ยวนี้ครับ"
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "คนขับรถบรรทุก G",
+      "Text": "น่าจะอีกสักพักใหญ่กว่าจะถึงทะเล นอนพักไปก่อนนะครับ"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "นานามิ",
+      "Text": "ได้อยู่แล้ว! จะให้รอแค่ไหนเราก็รอได้! แต่ถ้ารีบให้หน่อยก็จะยิ่งดีนะ!"
+    }
+  ],
+  "DialogTW": [
+    {
+      "Text": "前往龍宮之路（１）"
+    },
+    {
+      "CharacterName": 1033614413,
+      "Name": "廣播新聞",
+      "Text": "關於女武神矯正局的大規模越獄事件，現在為您帶來最新消息。"
+    },
+    {
+      "CharacterName": 1033614413,
+      "Name": "廣播新聞",
+      "Text": "聯邦學生會剛才透過聲明正式確認，\n有七名罪人趁著聯邦學生會長失蹤的混亂局勢從矯正局越獄。"
+    },
+    {
+      "CharacterName": 1033614413,
+      "Name": "廣播新聞",
+      "Text": "女武神警察學園已對全區發布最高警戒，從根本上封鎖越獄者的逃亡路線──"
+    },
+    {
+      "CharacterName": 2746145574,
+      "Name": "???",
+      "Text": "果然做完大事之後，就會有這種不便呢。"
+    },
+    {
+      "CharacterName": 2746145574,
+      "Name": "???",
+      "Text": "這個時段的古典音樂明明很好聽，卻因為插播快報讓一般節目都停止了。"
+    },
+    {
+      "CharacterName": 1033614413,
+      "Name": "廣播新聞",
+      "Text": "……現在，女武神矯……局發表聲明……現場……"
+    },
+    {
+      "CharacterName": 2746145574,
+      "Name": "???",
+      "Text": "哦，按照預定來到收訊死角了呢。我們就在這裡解散吧。"
+    },
+    {
+      "CharacterName": 1327796326,
+      "Name": "明美",
+      "Text": "呼……剛才實在悶得不行，現在總算好一點了。"
+    },
+    {
+      "CharacterName": 1327796326,
+      "Name": "明美",
+      "Text": "雖然擔心氧氣太多會被迫變成有氧運動，不過牆外的世界果然還是最棒的。"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "笑咪咪教授",
+      "Text": "之後有什麼計畫嗎？"
+    },
+    {
+      "CharacterName": 1327796326,
+      "Name": "明美",
+      "Text": "是啊，當然有。我打算先去見見老朋友呢。"
+    },
+    {
+      "CharacterName": 1327796326,
+      "Name": "明美",
+      "Text": "他們的告密害我在牢裡掉了不少肌肉，所以想拿頭盔團的各位來做做滑輪下拉。"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "笑咪咪教授",
+      "Text": "出獄後的計畫很重要呢。祝你旅途愉快。"
+    },
+    {
+      "CharacterName": 1419259347,
+      "Name": "誡",
+      "Text": "……世人在這種時候，似乎都會表達感謝。"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "笑咪咪教授",
+      "Text": "還是省省吧。我從來沒對你要求或期待過那種事。"
+    },
+    {
+      "CharacterName": 1419259347,
+      "Name": "誡",
+      "Text": "咯咯……理解得快是件好事。"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "笑咪咪教授",
+      "Text": "你接下來打算做什麼？"
+    },
+    {
+      "CharacterName": 1419259347,
+      "Name": "誡",
+      "Text": "這個嘛……我倒是考慮過幾件事。"
+    },
+    {
+      "CharacterName": 1419259347,
+      "Name": "誡",
+      "Text": "不過清算陳年的恩怨，才是理所當然的「人」之「道理」吧。"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "笑咪咪教授",
+      "Text": "……你也只有在想把世間的道德規範套用到別人身上時，才會談起這些。"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "笑咪咪教授",
+      "Text": "我也大概猜得到對象是誰……"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "笑咪咪教授",
+      "Text": "不，再說下去就是多管閒事了。"
+    },
+    {
+      "CharacterName": 1419259347,
+      "Name": "誡",
+      "Text": "你很清楚嘛。"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "笑咪咪教授",
+      "Text": "是啊。祝你清算愉快。"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "笑咪咪教授",
+      "Text": "那麼……"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "笑咪咪教授",
+      "Text": "唔嗯，你為什麼還待在這裡？"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "笑咪咪教授",
+      "Text": "最好快點下車哦。裝在車上的燃燒彈馬上就要爆炸了。"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "沒有比這裡更靠近海的地方嗎？\n此處對余而言太過陌生……"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "笑咪咪教授",
+      "Text": "我是一名顧問。\n雖然偶爾也會跑跑腿，但我可不記得自己當過計程車司機。"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "笑咪咪教授",
+      "Text": "已經被追蹤的車子，很難再繼續開下去了。"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "那，那余該怎麼辦？\n余連這裡是哪裡都不知道，身上也沒有盤纏……"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "笑咪咪教授",
+      "Text": "你不是讓奇普托斯的大洋聞之色變的「潮水的蛟龍」嗎？\n這點小事，你應該自己就能搞定才對。"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "笑咪咪教授",
+      "Text": "我的計畫是以秒計算的，所以沒有多餘的時間浪費在這裡。先失陪了。"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "嗚嗚……"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "笑咪咪教授",
+      "Text": "對了，你在矯正局至少照過鏡子吧？"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "笑咪咪教授",
+      "Text": "你的模樣本來就顯眼，女武神現在又在拚命搜查，最好把身分藏好。"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "笑咪咪教授",
+      "Text": "下次見吧。不必來找我。\n如果想還這份人情，等我要討回時自然會去找你。"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "身分……"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "大海到底在哪個方向……"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "……走了嗎？"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "得找到港口才行……但這裡太亮，連引路的星星都看不見……"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "風也……在建築物之間亂竄，讀不出方向……"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "果然還是討厭陸地。大海，大海，大海！"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "大海正在等著余，不能在這裡浪費時間──！"
+    },
+    {
+      "CharacterName": 2095517069,
+      "Name": "拉麵店老闆",
+      "Text": "來，上菜囉～！豚骨拉麵，大蒜加滿！"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "（嗚……）"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "（區區陸地的食物，味道倒是挺香的。果然該先吃頓飯再越獄嗎……）"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "（余非常想要……可是內帑金……）"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "（不對，大家在海上不是都會向余進貢食物嗎！根本不必在意！）"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "喂──！有沒有人──"
+    },
+    {
+      "CharacterName": 1921885066,
+      "Name": "木乃香",
+      "Text": "唉，我實在是沒胃口……已經夠忙了，居然還給我搞越獄……"
+    },
+    {
+      "CharacterName": 574326841,
+      "Name": "公安局職員",
+      "Text": "不過還是得吃飯啊，木乃香同學。一直待命到現在，這才是第一餐吧。"
+    },
+    {
+      "CharacterName": 1921885066,
+      "Name": "木乃香",
+      "Text": "「木乃香同學」！？\n好啊，你這傢伙看我被降級就跟我裝熟了是吧！？嗯？"
+    },
+    {
+      "CharacterName": 574326841,
+      "Name": "公安局職員",
+      "Text": "咳，咳呃！！開，開玩笑的啦！！啊啊！！反對暴力！！"
+    },
+    {
+      "CharacterName": 1921885066,
+      "Name": "木乃香",
+      "Text": "要是覺得大姐我被降級很好笑，我就讓你連升2級，臭小子！！！"
+    },
+    {
+      "CharacterName": 574326841,
+      "Name": "公安局職員",
+      "Text": "叫，叫警察啊～！！嗚啊啊～！"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "（女，女武神……！）"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "（聽說那些人就像陸地上的三叉戟一樣，得快逃才行！！）"
+    },
+    {
+      "CharacterName": 1921885066,
+      "Name": "木乃香",
+      "Text": "嗯？剛才是不是有人在叫？"
+    },
+    {
+      "CharacterName": 574326841,
+      "Name": "公安局職員",
+      "Text": "看到這副景象，哪個不怕死的人會出聲叫啊？"
+    },
+    {
+      "CharacterName": 1921885066,
+      "Name": "木乃香",
+      "Text": "唉，吃飯吧。好幾天都沒睡，耳朵好像出問題了……"
+    },
+    {
+      "CharacterName": 574326841,
+      "Name": "公安局職員",
+      "Text": "加油啊，前副局長。被降級又不是一兩天的事了。"
+    },
+    {
+      "CharacterName": 1921885066,
+      "Name": "木乃香",
+      "Text": "我氣的是你在取笑我啦！臭小子！"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "走到這裡是警察，走到那裡也是警察……"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "那些叫女武神的傢伙到底為什麼這麼多？簡直就像碼頭上的海蟑螂一樣到處都是嘛！"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "海蟑螂至少還有海的味道，余才不能被渾身散發卑賤土味的傢伙抓住。"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "看來要用兩條腿走到海邊是很困難了……"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "……啊，對了！"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "矯正局電視播的連續劇裡演過免費搭車的方法。記得是……"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "站在高速公路上伸出手臂，然後豎起大拇指！"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "嗯……是只伸一隻手嗎？還是要舉起兩隻手？"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "啊，來了！"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "好。喂，那邊奔馳而來的卑賤小東西啊。余就賜予爾侍奉此身的榮耀吧！"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "只要爾在那裡停下來，低頭叩拜──"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "嗯……！？"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "果然是要舉起兩隻手嗎？"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "嗚嗚……手好痠啊……"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "等，等一下……！"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "嗚嗚，現在連喉嚨都乾了，肚子也好餓……"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "停下來了！！"
+    },
+    {
+      "CharacterName": 344348194,
+      "Name": "貨車司機A",
+      "Text": "要搭便車嗎？要去哪──"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "好個無禮之徒！竟然讓余跑過來，真是沒規矩！"
+    },
+    {
+      "CharacterName": 344348194,
+      "Name": "貨車司機A",
+      "Text": "什，什麼？"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "龍王在呼喚，爾卻不停靠在正確位置，還在遠處把人呼來喚去。\n這裡若是海上，就是走木板之刑！"
+    },
+    {
+      "CharacterName": 344348194,
+      "Name": "貨車司機A",
+      "Text": "龍王……？海……？"
+    },
+    {
+      "CharacterName": 344348194,
+      "Name": "貨車司機A",
+      "Text": "什麼啊。穿得這麼古怪，是從哪個遙遠的學園來的嗎？"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "現在才認出來嗎？余就親自告訴爾，此身乃潮水的蛟──"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "笑咪咪教授",
+      "Text": "對了，你在矯正局至少照過鏡子吧？"
+    },
+    {
+      "CharacterName": 2431396679,
+      "Name": "笑咪咪教授",
+      "Text": "你的模樣本來就顯眼，女武神現在又在拚命搜查，最好把身分藏好。"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "蛟……"
+    },
+    {
+      "CharacterName": 344348194,
+      "Name": "貨車司機A",
+      "Text": "蛟？"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "……教育機構裡的普通學生罷了。"
+    },
+    {
+      "CharacterName": 344348194,
+      "Name": "貨車司機A",
+      "Text": "……"
+    },
+    {
+      "CharacterName": 344348194,
+      "Name": "貨車司機A",
+      "Text": "真是什麼怪學生都有，離我的車遠一點！"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "嗚嗚……"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "等，等一下啊啊啊！！"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "好險……明明得隱藏身分，卻還是不自覺照著習慣來……"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "下次得小心點。都到這裡了，可不能再回矯正局。"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "盡量少說話……小心翼翼地……"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "來了！"
+    },
+    {
+      "CharacterName": 1830627640,
+      "Name": "貨車司機B",
+      "Text": "要搭便車嗎？"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "（要是隨便說話可能會被懷疑，最好盡量隱藏身分）"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "（不要讓人起疑，少說話……）"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "呵，呵，呵……"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "這個嘛，爾覺得呢……？"
+    },
+    {
+      "CharacterName": 1830627640,
+      "Name": "貨車司機B",
+      "Text": "嗯？"
+    },
+    {
+      "CharacterName": 1830627640,
+      "Name": "貨車司機B",
+      "Text": "你不是要去哪裡嗎？都豎起大拇指把車攔下來了。"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "所，所以說，余不會說的，爾猜猜看吧！"
+    },
+    {
+      "CharacterName": 1830627640,
+      "Name": "貨車司機B",
+      "Text": "什麼啊，攔車是想惡作劇嗎？我都快忙死了，真是的！"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "啊，啊啊……"
+    },
+    {
+      "CharacterName": 609819678,
+      "Name": "公車司機",
+      "Text": "那個，客人？"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "啊？嗯……？"
+    },
+    {
+      "CharacterName": 609819678,
+      "Name": "公車司機",
+      "Text": "您不上車嗎？這是今天最後一班公車了。"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "那個，就是……"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "余怎麼可能搭這種像駁船一樣沒品味的交通工具！"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "嗯……當然如果爾懇求要免費載余，余倒是可以考慮一次──"
+    },
+    {
+      "CharacterName": 609819678,
+      "Name": "公車司機",
+      "Text": "……"
+    },
+    {
+      "CharacterName": 609819678,
+      "Name": "公車司機",
+      "Text": "對對對。下班前還真是什麼怪事都碰上了。"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "嗚嗚……所以余才討厭陸地……"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "沒有風也沒有浪……做什麼都要錢……"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "好想回到海上……"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "呼嚕……"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "嗚哇！？"
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "貨車司機G",
+      "Text": "小姐，你沒事吧？哪裡不舒服嗎？"
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "貨車司機G",
+      "Text": "怎麼在路邊睡著了？你在這裡待多久了？"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "嚇，嚇死余了！竟敢驚嚇余，真是無禮──"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "……海？這裡有海的味道。"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "這輛車該不會是要去海邊吧？"
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "貨車司機G",
+      "Text": "海的味道？啊啊，大概是因為剛才載了魚箱吧。"
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "貨車司機G",
+      "Text": "是會往海的方向去，不過要繞一點路。"
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "貨車司機G",
+      "Text": "是往鐘崎港那邊，不介意的話要不要載你一程？"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "好，好啊！只要是海邊哪裡都行！"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "嘿咻……"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "那就出航……出發！"
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "貨車司機G",
+      "Text": "（「只要是海邊哪裡都行」啊……）"
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "貨車司機G",
+      "Text": "（嗯，大概是有什麼說不出口的煩惱吧。真是青春啊～）"
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "貨車司機G",
+      "Text": "好，要出發囉。"
+    },
+    {
+      "CharacterName": 3857006107,
+      "Name": "貨車司機G",
+      "Text": "到海邊還要一段時間，你就休息一下吧。"
+    },
+    {
+      "CharacterName": 2999801546,
+      "Name": "七海",
+      "Text": "當然！要等多久都可以！不過快一點更好！"
+    }
+  ]
+}
